@@ -27,7 +27,7 @@ Inventory Management and Pricing Optimization
 
 | Name | Contribution |
 | ------------- | ------------- |
-| Raihan  | Content Cell  |
-| Faizah  | Developed demand forecasting model and dashboard  |
+| Raihan  | Developed demand forecasting model and dashboard  |
+| Faizah  | Content Cell  |
 | Arushi  | Content Cell  |
 | Shan Lei  | Content Cell  |
