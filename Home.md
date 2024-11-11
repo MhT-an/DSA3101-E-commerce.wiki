@@ -1,5 +1,1 @@
-## Project Overview and Objectives
-
-## Team Members and Their Roles
-
-## Quick Links
+DSA3101 Group 15 Wiki
