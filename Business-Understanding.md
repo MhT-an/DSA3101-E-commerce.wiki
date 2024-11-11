@@ -1,13 +1,15 @@
 ## Business Problem
 
-**Subgroup A: Customer Behavior and Sales Analysis**
+### **Subgroup A: Customer Behavior and Sales Analysis**
 
 **1. What are the key factors influencing customer purchasing behavior?**
 - Analyze historical sales data to identify patterns and trends.
 - Develop customer segmentation models based on purchasing behavior.
+
 **2. How can we improve customer retention and lifetime value?**
 - Calculate customer churn rates and identify at-risk customers.
 - Analyze the effectiveness of current retention strategies.
+
 **3. What are the most effective marketing channels and campaigns?**
 - Evaluate the ROI of different marketing channels.
 - Analyze the impact of various promotional campaigns on sales.
@@ -15,14 +17,16 @@
 ***
 
 
-**Subgroup B: Inventory Management and Pricing Optimization**
+### **Subgroup B: Inventory Management and Pricing Optimization**
 
 **1. How can we optimize inventory levels to minimize costs while ensuring product availability?**
 - Develop a demand forecasting model using historical sales data.
 - Create an inventory optimization algorithm to balance stock levels and costs.
+
 **2. What pricing strategies can we implement to maximize revenue?**
 - Analyze price elasticity for different product categories.
 - Develop a dynamic pricing model based on demand and competition.
+
 **3. How can we improve the efficiency of our supply chain?**
 - Analyze supplier performance and identify bottlenecks.
 - Optimize order fulfillment processes to reduce delivery times.
