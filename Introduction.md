@@ -23,3 +23,11 @@ Customer Behavior and Sales Analysis
 
 
 ### Subgroup B
+Inventory Management and Pricing Optimization
+
+| Name | Contribution |
+| ------------- | ------------- |
+| Raihan  | Content Cell  |
+| Faizah  | Developed demand forecasting model and dashboard  |
+| Arushi  | Content Cell  |
+| Shan Lei  | Content Cell  |
