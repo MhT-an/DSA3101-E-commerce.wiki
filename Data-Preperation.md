@@ -1,4 +1,4 @@
-## Google Analytics Dataset
+## 1. Google Analytics Dataset
 
 ### Advanced SQL Queries
 
@@ -9,7 +9,7 @@
 ### Final Dataset Structure
 
 
-## Online Retail Dataset
+## 2. Online Retail Dataset
 
 ### Data Cleaning
 
