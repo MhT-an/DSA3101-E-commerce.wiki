@@ -1,6 +1,6 @@
 ## DSA3101 Group 15 Wiki
 * [Introduction](https://github.com/MhT-an/DSA3101-E-commerce/wiki/Introduction)
-* [Business Understanding](https://github.com/MhT-an/DSA3101-E-commerce/wiki/Business-Unders8tanding)
+* [Business Understanding](https://github.com/MhT-an/DSA3101-E-commerce/wiki/Business-Understanding)
 * [Data Understanding](https://github.com/MhT-an/DSA3101-E-commerce/wiki/Data-Understanding)
 * [Data Preparation](https://github.com/MhT-an/DSA3101-E-commerce/wiki/Data-Preparation)
 * [Modeling](https://github.com/MhT-an/DSA3101-E-commerce/wiki/Modeling)
