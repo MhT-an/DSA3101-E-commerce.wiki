@@ -9,6 +9,7 @@ The goal is to develop a comprehensive analysis framework that can help e-commer
 ## Team Members and Their Roles
 
 ### Subgroup A
+Customer Behavior and Sales Analysis
 
 | Name | Contribution |
 | ------------- | ------------- |
