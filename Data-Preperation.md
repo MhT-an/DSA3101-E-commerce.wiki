@@ -1,18 +1,18 @@
 ## 1. Google Analytics Dataset
 
-### Advanced SQL Queries
+### * Advanced SQL Queries
 
-### Data Cleaning
+### * Data Cleaning
 
-### Feature Engineering
+### * Feature Engineering
 
-### Final Dataset Structure
+### * Final Dataset Structure
 
 
 ## 2. Online Retail Dataset
 
-### Data Cleaning
+### * Data Cleaning
 
-### Feature Engineering
+### * Feature Engineering
 
-### Final Dataset Structure
+### * Final Dataset Structure
