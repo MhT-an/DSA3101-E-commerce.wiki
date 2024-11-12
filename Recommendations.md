@@ -16,6 +16,8 @@
 
 5. **Customer Engagement**:
    - Since **purchasers** tend to engage more with the site, leveraging **interactive content** (e.g., quizzes, product configurators) could increase engagement and drive repeat visits. Offering **loyalty rewards** or **exclusive membership benefits** for repeat customers would encourage continued interactions.
+   - Engaging **frequent high-value** customers can help to **boost sales and improve turnover rates** for low velocity products. **Targeted marketing campaigns** can be designed to offer exclusive discounts and bundled deals where low velocity products are paired with previously purchased items. **Direct communication** through personalised notifications can further drive interest while cross-selling and upselling strategies can encourage this group of customers to purchase related low-velocity products.
+
 
 ---
 
