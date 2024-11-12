@@ -30,5 +30,4 @@ Inventory Management and Pricing Optimization
 | Raihan  | Developed demand forecasting model and dashboard  |
 | Faizah  | Content Cell  |
 | Arushi  | Content Cell  |
-| Shan Lei  | Analysed price elasticity, demand category and competition score to implement appropriate pricing strategies <br>
-Analysed supplier performance, identified bottlenecks and seasonal demand patterns to optimise order fulfilment processes  |
+| Shan Lei  | Analysed price elasticity, demand category and competition score to implement appropriate pricing strategies <br> Analysed supplier performance, identified bottlenecks and seasonal demand patterns to optimise order fulfilment processes  |
