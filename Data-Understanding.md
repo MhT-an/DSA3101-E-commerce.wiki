@@ -24,11 +24,9 @@ By combining Kaggle’s e-commerce transaction data with Google BigQuery’s Goo
 
 ## Data Quality Assessment
 
-### Data Quality Assessment
-
 When analyzing datasets from any source, ensuring data quality is critical for obtaining accurate insights and making reliable decisions. For this project, two datasets were utilized: **Kaggle datasets** and **Google BigQuery datasets**. Each dataset presented unique challenges in terms of data quality, which were assessed and handled accordingly.
 
-#### 1. **Kaggle Dataset Quality Assessment**
+### 1. **Kaggle Dataset Quality Assessment**
 
 The Kaggle dataset used in this analysis, while mostly clean, had several quality issues that needed to be addressed to ensure accurate analysis. Some of the key areas of concern include:
 
@@ -66,7 +64,7 @@ The Kaggle dataset used in this analysis, while mostly clean, had several qualit
 
 ---
 
-#### 2. **Google BigQuery Dataset Quality Assessment**
+### 2. **Google BigQuery Dataset Quality Assessment**
 
 Google BigQuery datasets, especially those from public data sources such as Google Analytics, often come with high-quality, structured data. However, there are still potential challenges and areas to assess for quality.
 
@@ -92,7 +90,7 @@ Google BigQuery datasets, especially those from public data sources such as Goog
 
 ---
 
-#### 3. **Overall Data Quality Strategy**
+### 3. **Overall Data Quality Strategy**
 
 To ensure the integrity of the analysis and subsequent results, the following general strategies were applied across both datasets:
 
