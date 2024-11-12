@@ -15,7 +15,7 @@ Customer Behavior and Sales Analysis
 | ------------- | ------------- |
 | Ervin  | Content Cell  |
 | Ming Hui  | Cleaned Online Retail dataset, analysed historical Sales data to identify patterns and trends.  |
-| Gregory  | Cleaned Amazon Sales dataset, calculated customer churn and retention rates  |
+| Gregory  | Calculated customer churn and retention rates, created visualisations for cohort analysis  |
 | Jia Quan  | Content Cell  |
 | Abner  | Content Cell  |
 
