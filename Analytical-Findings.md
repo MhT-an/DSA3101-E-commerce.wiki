@@ -36,7 +36,7 @@
 
 ## Addressing Business Questions
 
-* Data-Driven Decision-Making: The framework empowers businesses to make informed decisions backed by quantitative data, minimizing the risk of relying on gut-feelings or assumptions.
-* Revenue Growth: By optimizing customer engagement, sales funnels, and product performance, businesses can identify opportunities for growth and maximize revenue potential.
-* Customer Retention: By understanding customer behavior and tailoring experiences, businesses can improve retention and foster loyalty, ensuring long-term profitability.
-* Operational Efficiency: Predictive analytics helps businesses streamline inventory management, optimize pricing, and target marketing efforts more effectively, leading to better operational efficiency.
+* **Data-Driven Decision Making**: Our findings empowers businesses to make informed decisions backed by quantitative data, minimizing the risk of relying on gut-feelings or assumptions.
+* **Revenue Growth**: By optimizing customer engagement, sales funnels, and product performance, businesses can identify opportunities for growth and maximize revenue potential.
+* **Customer Retention**: By understanding customer behavior and tailoring experiences, businesses can improve retention and foster loyalty, ensuring long-term profitability.
+* **Operational Efficiency**: Predictive analytics helps businesses streamline inventory management, optimize pricing, and target marketing efforts more effectively, leading to better operational efficiency.
