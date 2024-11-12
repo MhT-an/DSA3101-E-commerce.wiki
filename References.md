@@ -1,1 +1,2 @@
-Citations for any external source used.
+1. [Google Analytics Dataset](https://support.google.com/analytics/answer/3437719?hl=en)
+2. [Online Retail Dataset](https://archive.ics.uci.edu/dataset/502/online+retail+ii)
