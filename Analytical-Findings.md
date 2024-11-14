@@ -60,6 +60,8 @@ This is in alignment with the top 3 revenue-generating states
  
 ![top_10_states_by_number_of_customers_and_churn_rates](https://github.com/user-attachments/assets/00c9755b-6ecc-4a20-966f-638b2d855b1b)
 
+Recommendations
+
 We recommend to focus on states like California and New York that have the largest customer bases, but also a high churn rate.  We could offer solutions tailored to these states in an attempt to retain customers. For example, over 95% of Californians have high speed internet. We can leverage on that and optimise this ecommerce platform for search engines and mobile devices.
 
 In addition to these, we can adopt other best practices like offering personalised incentives, enhancing customer support and conducting customer feedback surveys.
@@ -84,6 +86,10 @@ Untapped potential in affiliate marketing as it has a high ROI but makes up a lo
 
 ![conversion rate and average order value comparison](https://github.com/user-attachments/assets/ea49cf55-86c7-43bb-99f6-df25274fecc4)
 
+Recommendations
+
+- Conduct more marketing campaigns for accessories products to increase profits
+- Increase investments into marketing channels that promote accessories products
 
 # Inventory Management and Pricing Optimisation
 
