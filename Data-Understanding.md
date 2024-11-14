@@ -35,10 +35,10 @@ The **Online Retail dataset** generally exhibits good quality, but it contains a
 
 ### Google Analytics dataset:
 The **Google Analytics dataset**, especially the product-level data, poses significant challenges due to its nested structure:
-1. **Nested JSON columns**: the `hits.product` table contains nested JSON arrays, where each session may have multiple product interactions, leading to data redundancy and difficulty in aggregating metrics
-2. **Multiple product hits**: a single visit can generate multiple rows for each product, potentially overcounting product views, transactions, or revenue
-3. **Inconsistent product and revenue mapping**: some product hits are not associated with revenue or transaction data, resulting in incomplete records
-4. **Product duplication**: the same product might appear multiple times within the same session, inflating the product count and transaction metrics
+1. **Nested JSON Columns**: the `hits.product` table contains nested JSON arrays, where each session may have multiple product interactions, leading to data redundancy and difficulty in aggregating metrics
+2. **Multiple Product Hits**: a single visit can generate multiple rows for each product, potentially overcounting product views, transactions, or revenue
+3. **Inconsistent Product and Revenue Mapping**: some product hits are not associated with revenue or transaction data, resulting in incomplete records
+4. **Product Duplication**: the same product might appear multiple times within the same session, inflating the product count and transaction metrics
 
 
 ## Data Dictionary
@@ -81,7 +81,7 @@ The **Google Analytics dataset**, especially the product-level data, poses signi
 - **Conversion Rate**: 2.8%
 
 ## **2. Customer Demographics and Geography**
-a. The United States accounts for **94% of total sales**, with **California, New York, and Illinois** contributing to over **40% of the revenue** for the top performing products.
-b. Zooming into the revenue-generating products in the US, the top 3 categories—**Apparel, Office, and Accessories**—collectively generate over **60% of the revenue**. These product categories should be prioritized in targeted marketing campaigns.
+- The United States accounts for **94% of total sales**, with **California, New York, and Illinois** contributing to over **40% of the revenue** for the top performing products.
+- Zooming into the revenue-generating products in the US, the top 3 categories—**Apparel, Office, and Accessories**—collectively generate over **60% of the revenue**. These product categories should be prioritized in targeted marketing campaigns.
 
 <img src="https://github.com/user-attachments/assets/a9934941-729f-461b-926a-8b8dfc70424d" width="800" />
