@@ -27,7 +27,7 @@ Inventory Management and Pricing Optimization
 
 | Name | Contribution |
 | ------------- | ------------- |
-| Raihan  | Developed demand forecasting model and dashboard  |
-| Faizah  | Content Cell  |
+| Raihan  | Developed demand forecasting model using historical sales data and dashboard  |
+| Faizah  | Created inventory optimisation algorithm using demand forecasting model <br> Evaluated effectiveness of algorithm and model|
 | Arushi  | Analysed price elasticity, demand category and competition score of products in the online retail dataset <br> Developed dynamic pricing model and evaluation of model |
 | Shan Lei  | Analysed price elasticity, demand category and competition score of products in the online retail dataset <br> Optimise product-level order fulfilment processes through analysis of supplier performance, seasonal demand patterns and identification of bottlenecks |
