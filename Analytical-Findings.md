@@ -97,7 +97,7 @@ Our demand forecasting model and inventory optimisation algorithm have significa
 * **Improved Customer Satisfaction**: Accurate demand forecasting ensures that high-demand products are consistently available, reducing missed sales opportunities and enhancing customer satisfaction by meeting demand promptly.
 
 
-## Dynamic Pricing Model is rooted in economic principle
+## 2. Dynamic Pricing Model is rooted in economic principle
 The model’s pricing recommendations are rooted in economic principles, suggesting higher prices in low-competition, low-elasticity markets, while recommending price cuts for products in high-competition, high-elasticity markets to remain competitive and maximise revenue. The visualisations effectively illustrate these dynamics, providing a clear link between economic theory and the model’s practical pricing strategies.
 
 ![image](https://github.com/user-attachments/assets/d08e4e65-f0e4-43ad-b7e0-d503bed045b8)
