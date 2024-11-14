@@ -10,7 +10,7 @@
 
 ### Feature Engineering
 
-### Final Dataset Structure
+Aggregate sales and transactions for question specific purpose using advanced SQL queries.
 
 
 ## Online Retail Dataset
