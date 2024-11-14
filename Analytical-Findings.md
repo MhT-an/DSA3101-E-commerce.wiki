@@ -100,7 +100,7 @@ Our demand forecasting model and inventory optimisation algorithm have significa
 ## Dynamic Pricing Model is rooted in economic principle
 The model’s pricing recommendations are rooted in economic principles, suggesting higher prices in low-competition, low-elasticity markets, while recommending price cuts for products in high-competition, high-elasticity markets to remain competitive and maximise revenue. The visualisations effectively illustrate these dynamics, providing a clear link between economic theory and the model’s practical pricing strategies.
 
-![image](https://github.com/user-attachments/assets/5f862424-98f5-459f-98d1-2ead9f0cfa84)
+![image](https://github.com/user-attachments/assets/d08e4e65-f0e4-43ad-b7e0-d503bed045b8)
 
 * **Maximized Revenue**: By adjusting prices based on demand sensitivity (elasticity) and competition levels, the model helps capture optimal revenue for each product category.
 * **Competitive Advantage**: The model enables strategic price reductions in high-competition markets, helping the company retain market share and stay competitive without sacrificing too much profitability.
