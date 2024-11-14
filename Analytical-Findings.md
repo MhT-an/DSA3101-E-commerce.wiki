@@ -55,7 +55,7 @@
 
 # Inventory Management and Pricing Optimisation
 
-## Improved inventory turnover by 12.9%
+## 1. Improved inventory turnover by 12.9%
 Our demand forecasting model and inventory optimisation algorithm have significantly **improved inventory turnover by 12.9%**, moving it into a healthy target range of 1.5 - 2 for Ecommerce platforms. This improvement reduces holding costs, enhances cash flow, and ensures better alignment of inventory with actual demand, resulting in a more efficient and responsive inventory management system.
 
 <img src="https://github.com/user-attachments/assets/4b0506bd-c1cb-4d6d-a967-86989dbcdf0c" width="800" />
