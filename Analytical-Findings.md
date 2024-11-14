@@ -64,11 +64,25 @@ We recommend to focus on states like California and New York that have the large
 
 In addition to these, we can adopt other best practices like offering personalised incentives, enhancing customer support and conducting customer feedback surveys.
 
-## key insight 3
-[brief exp]
-[visualisation]
-[key benefits]
+## Affiliate and CPM are the most impactful marketing channels
 
+Marketing channel with the highest ROI (1447.2%) is **affiliate** marketing, delivering $14 of revenue for each dollar spent.
+However, affiliate marketing accounts for less than 0.2% of total revenue ($638) from marketing channels.
+**CPM** Marketing delivers a good balance of revenue volume ($129364) and ROI (636%).
+
+![marketing channel roi](https://github.com/user-attachments/assets/f2afd9d2-fd73-4259-8e9e-a8dc50490eb3)
+
+Invest more into CPM marketing solutions as they have a good ROI and occupy a sufficiently large share of revenue to justify.
+Investigate the expansion of the referral scheme as it also delivers good returns for a sizeable portion of revenue.
+Cut losses and disinvest in CPC marketing solutions as they are losing money.
+Untapped potential in affiliate marketing as it has a high ROI but makes up a low proportion of revenue
+
+## AW-accessories marketing campaign is the most successful
+
+**Average Order Value**: increase of 9.7%
+**Conversion Rate**: increase of 38.5%
+
+![conversion rate and average order value comparison](https://github.com/user-attachments/assets/ea49cf55-86c7-43bb-99f6-df25274fecc4)
 
 
 # Inventory Management and Pricing Optimisation
