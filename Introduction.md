@@ -13,7 +13,7 @@ Customer Behavior and Sales Analysis
 
 | Name | Contribution |
 | ------------- | ------------- |
-| Ervin  | Content Cell  |
+| Ervin  | Performed PCA and k-means clustering to segment customer groups and prepared recommendations for each cluster  |
 | Ming Hui | Cleaned Online Retail dataset <br> Analysed historical Sales data to identify trend & highlight actionable insights |
 | Gregory  | Calculated customer churn and retention rates, created visualisations for cohort analysis  |
 | Jia Quan  | Content Cell  |
