@@ -12,16 +12,15 @@
 **Potential Improvements**
   - FILL THIS IN 
 
-## K-means Clustering Clustering Model
+## K-means Clustering Model
 **Evaluation of Model Performance Against Business Objectives**
   - The K-Means clustering model effectively supported business objectives by categorizing products into 8 meaningful clusters, such as "Storage & Lunch Boxes" and "Kitchen Items," which enhanced revenue through targeted promotions, increasing category-specific sales. It also improved market competitiveness by enabling precise benchmarking and competitive pricing within specific clusters, as those products are related to each other. Overall, the model provided actionable insights to optimize pricing, marketing, and customer experience.
 
 **Limitations of Current Approach**
-  - FILL THIS IN
-
+  - K-Means clustering operates under the assumption that clusters are spherical, meaning data points within each cluster are distributed evenly around the cluster centroid. Hence it might assume that all categories have equal items, where that might not be the case. Some categories such as "Funny metal signs" or "Hot water bottles" might be more specific and have objects of the same kind rather than categories such as "Vintage Gift items" which is less specific and might have 2-3 kinds of items.
 
 **Potential Improvements**
-  - FILL THIS IN
+  -  K-Means + DBSCAN hybrid could be an approach to improve this model. While K-Means works best with spherical clusters, product descriptions may form irregular clusters due to varying lengths, semantics, and vocabularies. DBSCAN can capture these irregularities in dense regions before applying K-Means for fine-tuned categorisation and hence align better with business objectives, such as personalized pricing or targeted marketing.
 
 ## Prophet
 **Evaluation of Model Performance Against Business Objectives**
@@ -38,7 +37,7 @@
 
 
 
-
+SORRY IDK WHERE THIS BELONGS 
 - Incorporate additional data sources such as website behavior, engagement with specific marketing campaigns, and external factors like social media trends or economic indicators. This could provide a deeper insight and improve the dimensionality, richness, and accuracy of the segmentation.
 
 - Advanced methods can be employed to supplement our analysis, such as hierarchical clustering, DBSCAN, or Gaussian Mixture Models (GMM) to handle non-linear relationships in the data. Neural networks can be used to support predictive modeling and adaptive control. Furthermore, natural language processing and time series analysis could improve the model’s ability to capture complex and dynamic patterns in data. Autoencoders can also be used to predict customer behaviour, sales, and customer churn. This is particularly useful for anomaly detection as their ability to learn data representations and reconstruct inputs can be tapped upon.
