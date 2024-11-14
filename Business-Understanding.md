@@ -53,8 +53,8 @@ The project targets **CXOs** seeking strategic guidance for business decisions a
    - **Success**: Creation of accurate customer segments (e.g., high-value, frequent buyers, one-time purchasers) based on purchasing behavior.
 
 2. **Improving Customer Retention and Lifetime Value**
-   - **Success**: Reduced churn rate by **X%** through targeted retention strategies (e.g., personalized offers or loyalty programs).
-   - **Success**: Increased **Customer Lifetime Value (CLV)** by **Y%** through improved segmentation and personalized marketing efforts.
+   - **Success**: Identified the key locations by number of customers where churn rate is high.
+   - **Success**: Creating a cohort analysis for retention rates to closer examine the retention strategies for under-performing months.
 
 3. **Effectiveness of Marketing Channels and Campaigns**
    - **Success**: Clear identification of the top **1-3 most profitable marketing channels** based on ROI analysis (e.g., email marketing, social ads).
