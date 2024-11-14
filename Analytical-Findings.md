@@ -1,4 +1,4 @@
-# AQ1: Customer Purchase Behavior
+# AQ1: Key factors influencing customer purchasing behavior
 
 ## Key Insights
 **Revenue and Traffic Overview**:
