@@ -10,17 +10,18 @@
   - **Limited Predictive Power** - The segmentation approach is based on past purchase trends, which may not be fully predictive of future behavior, especially as consumer preferences and market dynamics shift.
 
 **Potential Improvements**
-  - 
+  - FILL THIS IN 
 
 ## K-means Clustering Clustering Model
 **Evaluation of Model Performance Against Business Objectives**
   - The K-Means clustering model effectively supported business objectives by categorizing products into 8 meaningful clusters, such as "Storage & Lunch Boxes" and "Kitchen Items," which enhanced revenue through targeted promotions, increasing category-specific sales. It also improved market competitiveness by enabling precise benchmarking and competitive pricing within specific clusters, as those products are related to each other. Overall, the model provided actionable insights to optimize pricing, marketing, and customer experience.
 
 **Limitations of Current Approach**
-  - 
+  - FILL THIS IN
+
 
 **Potential Improvements**
-  - 
+  - FILL THIS IN
 
 ## Prophet
 **Evaluation of Model Performance Against Business Objectives**
@@ -30,8 +31,7 @@
   - **Feature selection and scalability** - The model may not incorporate all relevant factors influencing customer behavior, such as social media activity or competitor pricing. This could result in less accurate segments. Additionally, k-means may struggle to scale with larger datasets or more complex, non-linear relationships in the data.
 
 **Potential Improvements**
-
-
+  - FILL THIS IN
 
 
 
