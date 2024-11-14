@@ -1,16 +1,9 @@
 ## Key Challenges
 
-1. **Data Quality and Inconsistencies**  
-   - **Challenge**: Both datasets (Kaggle and Google Analytics) presented various data quality issues. The Kaggle dataset had inconsistent product descriptions, missing values, and errors in invoice numbers, while the Google Analytics dataset had complex nested JSON structures for product data, making it challenging to extract meaningful insights.  
-   - **Resolution**: These challenges were tackled through a combination of data cleaning (e.g., handling missing values, standardizing descriptions) and data transformation techniques (e.g., flattening nested JSON) to ensure that the datasets were usable for analysis.
-
-2. **Handling Large and Complex Data**  
-   - **Challenge**: The Google Analytics dataset contained large amounts of complex data, including detailed session-level information and product-level transactions. Extracting meaningful patterns and ensuring accurate aggregation was resource-intensive and time-consuming.  
-   - **Resolution**: By leveraging BigQuery’s powerful querying capabilities and optimizing SQL queries, we were able to efficiently process and aggregate the data to uncover valuable insights. Additionally, using tools like Pandas and Plotly allowed us to visualize the findings for better understanding.
-
-3. **User Behavior Analysis and Conversion Optimization**  
-   - **Challenge**: Analyzing customer behavior and identifying the key conversion bottlenecks (such as the 80% drop-off from product views to checkout) was difficult due to the large volume of interactions and varying customer paths.  
-   - **Resolution**: By focusing on key customer actions, such as product views, checkout initiations, and completed purchases, we were able to map the conversion funnel and make targeted recommendations for improving the user experience.
+Category	Challenge	Resolution
+Data Quality and Inconsistencies	Both datasets (Kaggle and Google Analytics) presented various data quality issues. The Kaggle dataset had inconsistent product descriptions, missing values, and errors in invoice numbers, while the Google Analytics dataset had complex nested JSON structures for product data, making it challenging to extract meaningful insights.	These challenges were tackled through a combination of data cleaning (e.g., handling missing values, standardizing descriptions) and data transformation techniques (e.g., flattening nested JSON) to ensure that the datasets were usable for analysis.
+Handling Large and Complex Data	The Google Analytics dataset contained large amounts of complex data, including detailed session-level information and product-level transactions. Extracting meaningful patterns and ensuring accurate aggregation was resource-intensive and time-consuming.	By leveraging BigQuery’s powerful querying capabilities and optimizing SQL queries, we were able to efficiently process and aggregate the data to uncover valuable insights. Additionally, using tools like Pandas and Plotly allowed us to visualize the findings for better understanding.
+User Behavior Analysis and Conversion Optimization	Analyzing customer behavior and identifying the key conversion bottlenecks (such as the 80% drop-off from product views to checkout) was difficult due to the large volume of interactions and varying customer paths.	By focusing on key customer actions, such as product views, checkout initiations, and completed purchases, we were able to map the conversion funnel and make targeted recommendations for improving the user experience.
 
 ## Our Approach
 
