@@ -1,12 +1,12 @@
 # Customer Behavior & Sales Analysis
 
 ## **1. Seasonal Trends**
-- **Sales Peaks**: Significant sales spikes occur during **year-end** and **April**, particularly in **Apparel** and **Accessories**, where sales are **2x higher** than typical months. This insight suggests the need to design **targeted discounts and marketing campaigns** well in advance of these high-potential periods to optimize sales.
+- **Significant sales spikes** occur during **year-end** and **April**, particularly in **Apparel** and **Accessories**, where sales are **2x higher** than typical months. This insight suggests the need to design **targeted discounts and marketing campaigns** well in advance of these high-potential periods to optimize sales.
 
 <img src="https://github.com/user-attachments/assets/47f4e7bd-afda-4572-a7c5-000fec3fdb0f" width="700" />
 
 ## **2. Drop-off and Engagement Issues**
-- **Product Detail View Drop-off**: There is a concerning **80% drop-off rate** from **product detail views** to **checkout**, highlighting the need for **customer engagement strategies** to guide users through the purchase funnel and address any friction points in the process.
+- **Drop-off from Product Detail View**: There is a concerning **80% drop-off rate** from **product detail views** to **checkout**, highlighting the need for **customer engagement strategies** to guide users through the purchase funnel and address any friction points in the process.
 - **Behavioral Insights**: **Purchasers** tend to visit the site **2.02 times more**, spend **15 minutes more** on the website, and view **28.68 more pages** on average compared to non-purchasers. This emphasizes the importance of **re-targeting strategies**, **content personalization**, and **optimizing product pages** to increase conversion rates.
 
 <img src="https://github.com/user-attachments/assets/a9fd47ac-6473-45a4-b2bc-f5062ff77784" width="700"/>
@@ -68,31 +68,19 @@ Recommendations
 # Inventory Management and Pricing Optimisation
 
 ## 1. Improved inventory turnover by 12.9%
-Our demand forecasting model and inventory optimisation algorithm have significantly **improved inventory turnover by 12.9%**, moving it into a healthy target range of 1.5 - 2 for Ecommerce platforms. This improvement reduces holding costs, enhances cash flow, and ensures better alignment of inventory with actual demand, resulting in a more efficient and responsive inventory management system.
+Our demand forecasting model and inventory optimisation algorithm have significantly **improved inventory turnover by 12.9%**, moving it into a healthy target range of 1.5 - 2 for Ecommerce platforms. This improvement reduces holding costs, enhances cash flow, and ensures better alignment of inventory with actual demand, resulting in a more efficient and responsive inventory management system. The business is in a better position to align stock levels with actual demand, reducing overstock and stockouts. High-demand products can also be consistently available by stocking in advance based on accurate forecasted figures.
 
 <img src="https://github.com/user-attachments/assets/4b0506bd-c1cb-4d6d-a967-86989dbcdf0c" width="800" />
 
-* **Enhanced Inventory Efficiency**: Our demand forecasting and inventory optimization models enable businesses to align stock levels with actual demand, reducing overstock and stockouts.
-* **Cost Reduction**: By optimizing reorder points, safety stock, and order quantities, businesses can lower holding costs and minimize stockouts, leading to significant savings in operational expenses and improved cash flow management.
-* **Improved Customer Satisfaction**: Accurate demand forecasting ensures that high-demand products are consistently available, reducing missed sales opportunities and enhancing customer satisfaction by meeting demand promptly.
-
 
 ## 2. Dynamic Pricing Model is rooted in economic principle
-The model’s pricing recommendations are rooted in economic principles, suggesting higher prices in low-competition, low-elasticity markets, while recommending price cuts for products in high-competition, high-elasticity markets to remain competitive and maximise revenue. The visualisations effectively illustrate these dynamics, providing a clear link between economic theory and the model’s practical pricing strategies.
+The model’s pricing recommendations are rooted in economic principles, suggesting higher prices in low-competition and low-elasticity markets, while recommending price cuts for products in high-competition and high-elasticity markets to remain relevant and competitive. The visualisations effectively illustrate these dynamics, providing a clear link between economic theory and the model’s practical pricing strategies.
 
 <img src="https://github.com/user-attachments/assets/d08e4e65-f0e4-43ad-b7e0-d503bed045b8" width="800"/>
-
-* **Maximized Revenue**: By adjusting prices based on demand sensitivity (elasticity) and competition levels, the model helps capture optimal revenue for each product category.
-* **Competitive Advantage**: The model enables strategic price reductions in high-competition markets, helping the company retain market share and stay competitive without sacrificing too much profitability.
-* **Data-Driven Decision Making**: Using price elasticity and competition data, the model provides insights for more informed, precise pricing adjustments, reducing guesswork.
 
 ## 3. Peak Order Placement in Q4
 This insight identifies Q4, particularly in November and December, as the period with the highest order volume. This could be largely driven by key sales events like Singles' Day (11.11), Black Friday and the holiday season. These seasonal spikes in demand require specific inventory and fulfilment strategies to ensure product availability and minimise delays.
 
 <img src="https://github.com/user-attachments/assets/fa50f4be-b02a-46b3-a82c-12b247629d6e" width="800"/>
-
-* **Inventory Readiness**: By understanding the peak demand periods, inventory can be optimised in advance to avoid stockout and fulfil orders promptly during Q4 sales events.
-* **Reduced Lead Times**: Preparation for Q4 demand spikes helps reduce lead times by ensuring warehouses are stocked and order fulfilment processes are ready to handle increased demand.
-* **Increased Customer Satisfaction**: Ensuring product availability during these peak periods boosts customer satisfaction and helps maximise sales opportunities.
 
 
