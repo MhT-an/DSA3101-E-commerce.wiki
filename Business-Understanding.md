@@ -69,8 +69,8 @@ The project targets **CXOs** seeking strategic guidance for business decisions a
    - **Success**: Improved **inventory turnover ratio** by **Z%**, ensuring products are available without overstocking.
 
 2. **Effective Pricing Strategies**
-   - **Success**: Identified and implemented pricing strategies that increase revenue by **X%** through dynamic pricing based on demand and competition.
-   - **Success**: Improved **price elasticity models**, with at least **Y% increase in sales** for products with optimized pricing.
+   - **Target**: Align pricing adjustments with prevailing economic and market trends to ensure competitiveness and value perception.
+   - **Success**: Achieved 40% correlation between price changes and key market indicators like competitor pricing. Additionally, received a 28% correlation between price changes and price elasticity to reflect consumer sensitivity in pricing decisions.
 
 3. **Improving Supply Chain Efficiency**
    - **Success**: Streamlined order fulfilment and supplier performance, ensuring **faster delivery** and **more consistent product availability** by optimizing warehouse processes and enhancing supplier on-time delivery
