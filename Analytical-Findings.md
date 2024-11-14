@@ -49,10 +49,19 @@
 * **Customer Retention**: By understanding customer behavior and tailoring experiences, businesses can improve retention and foster loyalty, ensuring long-term profitability.
 * **Operational Efficiency**: Predictive analytics helps businesses streamline inventory management, optimize pricing, and target marketing efforts more effectively, leading to better operational efficiency.
 
-## key insight 2
-[brief exp]
-[visualisation]
-[key benefits]
+## High Churn rates across the US states
+Average Churn rates: 87.22%
+States with the largest customer base and high churn rates: 
+- California (3041 customers, 88.19%) 
+- New York (1290 customers, 91.78%)
+- Illinois (331 customers, 91.24%)
+This is in alignment with the top 3 revenue-generating states
+ 
+![top_10_states_by_number_of_customers_and_churn_rates](https://github.com/user-attachments/assets/00c9755b-6ecc-4a20-966f-638b2d855b1b)
+
+We recommend to focus on states like California and New York that have the largest customer bases, but also a high churn rate.  We could offer solutions tailored to these states in an attempt to retain customers. For example, over 95% of Californians have high speed internet. We can leverage on that and optimise this ecommerce platform for search engines and mobile devices.
+
+In addition to these, we can adopt other best practices like offering personalised incentives, enhancing customer support and conducting customer feedback surveys.
 
 ## key insight 3
 [brief exp]
