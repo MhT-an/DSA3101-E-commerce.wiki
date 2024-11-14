@@ -1,5 +1,3 @@
-# MODELS
-
 ## K-Means customer segmentation model
 **Evaluation of Model Performance Against Business Objectives**
   - The customer segmentation model’s performance aligns with our business objectives by identifying distinct customer groups based on purchasing behavior and engagement metrics, which allows for targeted marketing strategies. By associating each of the four k-means clusters with specific marketing channels (e.g., organic, CPC, referrals), the model supports more cost-effective and personalized marketing approaches. This segmentation strategy also helps improve customer satisfaction and retention by tailoring engagement efforts, hence driving higher revenue and meeting the objective of maximizing profitability.
