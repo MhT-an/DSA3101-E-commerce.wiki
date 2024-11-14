@@ -26,8 +26,8 @@
 ## Model Performance Metrics and Interpretation
 
 - **K-means Clustering**:
-- **Silhouette Score**: This metric was used to assess how well-separated the clusters are. A higher score indicates better-defined clusters.
-- **Interpretation**: A high silhouette score indicates that the product clusters are well-defined and the grouping is meaningful. It ensures that products within the same cluster share similar characteristics.
+  - **Silhouette Score**: This metric was used to assess how well-separated the clusters are. A higher score indicates better-defined clusters.
+  - **Interpretation**: A high silhouette score indicates that the product clusters are well-defined and the grouping is meaningful. It ensures that products within the same cluster share similar characteristics.
 
 - **Prophet Model**:
   - **Plotting of Seasonal Component**: To visualize how Prophet interprets the seasonality.
