@@ -50,12 +50,12 @@
 * **Operational Efficiency**: Predictive analytics helps businesses streamline inventory management, optimize pricing, and target marketing efforts more effectively, leading to better operational efficiency.
 
 ## High Churn rates across the US states
-Average Churn rates: 87.22%
+**Average Churn rates**: 87.22%
 
 States with the largest customer base and high churn rates: 
-- California (3041 customers, 88.19%) 
-- New York (1290 customers, 91.78%)
-- Illinois (331 customers, 91.24%)
+- **California** (3041 customers, 88.19%) 
+- **New York** (1290 customers, 91.78%)
+- **Illinois** (331 customers, 91.24%)
 This is in alignment with the top 3 revenue-generating states
  
 ![top_10_states_by_number_of_customers_and_churn_rates](https://github.com/user-attachments/assets/00c9755b-6ecc-4a20-966f-638b2d855b1b)
