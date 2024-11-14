@@ -9,9 +9,9 @@
 
 - **Lack of Granular Customer Data** - Customer segmentation did not account for more detailed customer demographics (e.g., age, gender, income level) or psychographics (e.g., lifestyle, preferences) due to data limitation.
 
-- **Insufficient Insights into Purchase Drivers**: The current dataset doesn’t include customer feedback or qualitative data, which could provide valuable context on why customers make purchases in certain categories or during specific times.
+- **Insufficient Insights into Purchase Drivers** - The current dataset doesn’t include customer feedback or qualitative data, which could provide valuable context on why customers make purchases in certain categories or during specific times.
 
-- **Limited Predictive Power**: The segmentation approach is based on past purchase trends, which may not be fully predictive of future behavior, especially as consumer preferences and market dynamics shift.
+- **Limited Predictive Power** - The segmentation approach is based on past purchase trends, which may not be fully predictive of future behavior, especially as consumer preferences and market dynamics shift.
 
 
 
