@@ -14,7 +14,7 @@
 
 ## K-means Clustering Model
 **Evaluation of Model Performance Against Business Objectives**
-  - The K-Means clustering model effectively supported business objectives by categorizing products into 8 meaningful clusters, such as "Storage & Lunch Boxes" and "Kitchen Items," which enhanced revenue through targeted promotions, increasing category-specific sales. It also improved market competitiveness by enabling precise benchmarking and competitive pricing within specific clusters, as those products are related to each other. Overall, the model provided actionable insights to optimize pricing, marketing, and customer experience.
+  - The K-Means clustering model effectively supported business objectives by categorizing products into 8 meaningful clusters, such as "Storage & Lunch Boxes" and "Kitchen Items," which improved market competitiveness by enabling precise benchmarking and competitive pricing within specific clusters, hence calculating competition of products to those related ti them. Overall, the model provided actionable insights to optimize pricing, marketing, and customer experience.
 
 **Limitations of Current Approach**
   - K-Means clustering operates under the assumption that clusters are spherical, meaning data points within each cluster are distributed evenly around the cluster centroid. Hence it might assume that all categories have equal items, where that might not be the case. Some categories such as "Funny metal signs" or "Hot water bottles" might be more specific and have objects of the same kind rather than categories such as "Vintage Gift items" which is less specific and might have 2-3 kinds of items.
