@@ -10,7 +10,9 @@
   - **Limited Predictive Power** - The segmentation approach is based on past purchase trends, which may not be fully predictive of future behavior, especially as consumer preferences and market dynamics shift.
 
 **Potential Improvements**
-  - FILL THIS IN 
+  - Incorporate additional data sources such as website behavior, engagement with specific marketing campaigns, and external factors like social media trends or economic indicators. This could provide a deeper insight and improve the dimensionality, richness, and accuracy of the segmentation.
+  - Neural networks can be used to support predictive modeling and adaptive control. Furthermore, natural language processing and time series analysis could improve the model’s ability to capture complex and dynamic patterns in data. Autoencoders can also be used to predict customer behaviour, sales, and customer churn. This is particularly useful for anomaly detection as their ability to learn data representations and reconstruct inputs can be tapped upon.
+  - Perform sentiment analysis on customers’ reviews using NLP tools (e.g. NLTK, spaCy) to preprocess text. Combining sentiment scores with customer segments can reveal which groups are most or least satisfied, hence help redirect retention efforts where needed.
 
 ## K-means Clustering Model
 **Evaluation of Model Performance Against Business Objectives**
@@ -30,16 +32,4 @@
   - **Feature selection and scalability** - The model may not incorporate all relevant factors influencing customer behavior, such as social media activity or competitor pricing. This could result in less accurate segments. Additionally, k-means may struggle to scale with larger datasets or more complex, non-linear relationships in the data.
 
 **Potential Improvements**
-  - FILL THIS IN
-
-
-
-
-
-
-SORRY IDK WHERE THIS BELONGS 
-- Incorporate additional data sources such as website behavior, engagement with specific marketing campaigns, and external factors like social media trends or economic indicators. This could provide a deeper insight and improve the dimensionality, richness, and accuracy of the segmentation.
-
-- Advanced methods can be employed to supplement our analysis, such as hierarchical clustering, DBSCAN, or Gaussian Mixture Models (GMM) to handle non-linear relationships in the data. Neural networks can be used to support predictive modeling and adaptive control. Furthermore, natural language processing and time series analysis could improve the model’s ability to capture complex and dynamic patterns in data. Autoencoders can also be used to predict customer behaviour, sales, and customer churn. This is particularly useful for anomaly detection as their ability to learn data representations and reconstruct inputs can be tapped upon.
-
-- Perform sentiment analysis on customers’ reviews using NLP tools (e.g. NLTK, spaCy) to preprocess text. Combining sentiment scores with customer segments can reveal which groups are most or least satisfied, hence help redirect retention efforts where needed.
+  - One way to improve could be to use hybrid modelling. Prophet's time series forecasting with machine learning models like XGBoost or Random Forest could improve predictive accuracy by capturing both time-based trends and complex relationships. While Prophet excels at identifying seasonality and trends, it may struggle with factors like social media activity, competitor pricing, or other external influences. By using machine learning models to predict residuals or account for these additional factors, the combined approach provides a more accurate forecast. This method enhances the model's ability to adapt to intricate interactions in the data, offering a more comprehensive solution for demand forecasting and trend analysis.
