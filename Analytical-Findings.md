@@ -74,10 +74,12 @@ However, affiliate marketing accounts for less than 0.2% of total revenue ($638)
 
 ![marketing channel roi](https://github.com/user-attachments/assets/f2afd9d2-fd73-4259-8e9e-a8dc50490eb3)
 
-Invest more into CPM marketing solutions as they have a good ROI and occupy a sufficiently large share of revenue to justify.
-Investigate the expansion of the referral scheme as it also delivers good returns for a sizeable portion of revenue.
-Cut losses and disinvest in CPC marketing solutions as they are losing money.
-Untapped potential in affiliate marketing as it has a high ROI but makes up a low proportion of revenue
+Recommendations
+
+- Invest more into **CPM marketing solutions** as they have a good ROI and occupy a sufficiently large share of revenue to justify.
+- Investigate the **expansion of the referral scheme** as it also delivers good returns for a sizeable portion of revenue.
+- Cut losses and **disinvest in CPC** marketing solutions as they are losing money.
+- **Untapped potential** in affiliate marketing as it has a high ROI but makes up a low proportion of revenue
 
 ## AW-accessories marketing campaign is the most successful
 
@@ -88,8 +90,8 @@ Untapped potential in affiliate marketing as it has a high ROI but makes up a lo
 
 Recommendations
 
-- Conduct more marketing campaigns for accessories products to increase profits
-- Increase investments into marketing channels that promote accessories products
+- Conduct more **marketing campaigns** for accessories products to increase profits
+- Increase **investments** into marketing channels that promote accessories products
 
 # Inventory Management and Pricing Optimisation
 
