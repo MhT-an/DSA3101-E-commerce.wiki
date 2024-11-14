@@ -22,7 +22,9 @@ In the landing page, you will be able to see 5 tabs on the left. By default you 
  - 2. Click another tab of interest to view the plot
 
 ### Tab 1: Conversion Funnel
-[abner you wanna show how your plot works? or laze]
+![Screenshot 2024-11-15 015931](https://github.com/user-attachments/assets/496267cc-9998-4e58-a5ab-2ac6d72bc280)
+In this example, you can navigate your cursor to the category and stage of interest to see the proportion of customers that remain in the funnel at this stage.
+
 
 ### Tab 2: Conversion Rate by Channel
 [guide]
