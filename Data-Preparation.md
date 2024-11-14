@@ -31,18 +31,23 @@ Aggregate sales and transactions for question specific purpose using advanced SQ
 ### Feature Engineering
 
 1. Category
+
 We used k-means clustering to group products into predefined categories based on their descriptions. The descriptions were vectorized using TF-IDF (Term Frequency-Inverse Document Frequency), which transformed the text data into numerical features representing the importance of each word across the product descriptions. The optimal number of clusters was determined using the Elbow Method by observing the "elbow" point on the WCSS (Within-Cluster Sum of Squares) plot. The products were grouped into 8 categories such as "Storage & Lunch Boxes," "Kitchen Items," "Funny Metal Signs," etc.
 
 2. Price Elasticity of Demand (PED)
+
 PED was calculated by measuring the percentage change in quantity sold relative to the percentage change in price. The dataset was grouped by Description and UnitPrice, and the total Quantity sold at each unique price point was aggregated. The mean price elasticity for each product description was computed, removing extreme values that might have been influenced by low sales at certain price points.
 
 3. Competition
+
 The competition score was calculated by evaluating the competitive environment for each product. Factors like market share, the number of competing products, and product visibility were used to determine the level of competition. This score was categorized into three levels: Low, Medium, and High, reflecting the intensity of competition faced by each product.
 
 4. Demand and demand category
+
 To calculate the demand for each product, we first computed the total quantity sold and the average unit price for each product description. The demand score was then adjusted using price elasticity to account for how sensitive demand is to price changes. A final demand score was created by combining the price-weighted demand and adjusted demand.
 
 5. Demand category
+
 The products were categorised into demand levels (Low, Medium, High) based on their demand score. The 33rd and 66th percentiles of the demand scores were used as thresholds to define the categories.
 
 ### Final Dataset Structure
