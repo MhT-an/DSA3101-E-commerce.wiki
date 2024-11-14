@@ -42,7 +42,7 @@ You can hover on the forecasted plot(orange line) and it will show you the 5 key
 5. ROP
 
 ### Tab 4: Demand & Competition
-Similarly, there is also a dropdown menu here where you can `Select a Product Category`. Should no category be chosen, the plots will show for ALL products.
+Similarly, there is also a dropdown menu here where you can `Select a Product Category`. Should no category be chosen, the plots will show for **ALL** products.
 ![Screenshot 2024-11-14 at 11 54 22 PM](https://github.com/user-attachments/assets/8323891e-81ee-419a-9849-493a3f4449eb)
 
 Otherwise you can choose to filter using the dropdown function. Lets take **Hot Water Bottles** as an example:
