@@ -18,6 +18,9 @@
    - Since **purchasers** tend to engage more with the site, leveraging **interactive content** (e.g., quizzes, product configurators) could increase engagement and drive repeat visits. Offering **loyalty rewards** or **exclusive membership benefits** for repeat customers would encourage continued interactions.
    - Engaging **frequent high-value** customers can help to **boost sales and improve turnover rates** for low velocity products. **Targeted marketing campaigns** can be designed to offer exclusive discounts and bundled deals where low velocity products are paired with previously purchased items. **Direct communication** through personalised notifications can further drive interest while cross-selling and upselling strategies can encourage this group of customers to purchase related low-velocity products.
 
+6. **Incorporate Time-Based Pricing (Seasonality & Trends)**:
+  - Rationale: Seasonality and trends (e.g., holidays, weather-related products) significantly impact demand. Dynamic pricing should account for these changes to maximize revenue.
+  - How: Leverage time-series forecasting models (like Prophet) to predict demand fluctuations based on seasonality. Adjust prices accordingly by increasing prices during peak seasons, implementing discounting strategies during off-peak times and using short-term trends to make real-time price adjustments.
 
 ---
 
