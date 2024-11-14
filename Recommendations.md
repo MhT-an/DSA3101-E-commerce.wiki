@@ -11,10 +11,10 @@
    - **Improve Product Pages**: Enhance product descriptions, images, and recommendations to make the pages more engaging. **Personalized content** (based on past browsing or preferences) can increase time on page and reduce drop-offs.
 
 4. **Retargeting and Personalization**:
-   - **Reconnect with Interested Shoppers**: Use retargeting ads and email campaigns to people who visited product pages but did not complete a purchase. Highlight related products, special offers, or stock updates to bring customers back to the site.  This approach not only drives sales but also builds a stronger connection with potential customers by showing that you understand and value their interest.
-
-5. **Customer Engagement**:
-   - Engaging **frequent high-value** customers can help to **boost sales and improve turnover rates** for low velocity products. **Targeted marketing campaigns** can be designed to offer exclusive discounts and bundled deals where low velocity products are paired with previously purchased items. **Direct communication** through personalised notifications can further drive interest while cross-selling and upselling strategies can encourage this group of customers to purchase related low-velocity products.
+   - **'Browsers On-A-Budget’ cluster recommendation**: This group could respond well to organic content marketing strategies, such as SEO-driven blog posts or social media content highlighting discounts or value for money. This approach is cost-effective and builds trust with users who may be hesitant to buy.
+   **‘Casual Consumers’ cluster recommendation**: Cost per mile advertising, especially on social media or targeted ad networks, would effectively keep the brand top-of-mind for this audience. They may not engage actively but might convert if they see an ad at the right moment.
+   **‘Value Valorants’ cluster recommendation**: Referral marketing can be effective for this group, as they might respond positively to peer recommendations. Offering incentives for referrals can encourage conversions, as these shoppers are likely looking for reassurances about value.
+   **‘Luxurious Loyalists’ cluster recommendation**: Affiliate marketing can help tap into this group’s interest by promoting premium offerings or exclusive products. Since these consumers are high-value, affiliates with a trusted audience in relevant niches can enhance engagement and conversion.
 
 6. **Emphasize Revenue Optimization by setting dynamic prices**:
    - The dynamic pricing model enables the business to set prices based on real data—adjusting prices when demand is high to capture more revenue and lowering prices in competitive or price-sensitive markets to attract more customers. Hence, by adjusting the price based on current market conditions, this data-driven approach can lead to higher profitability compared to a fixed pricing model.
