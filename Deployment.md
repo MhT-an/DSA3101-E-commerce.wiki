@@ -22,12 +22,16 @@ In the landing page, you will be able to see 5 tabs on the left. By default you 
  - 2. Click another tab of interest to view the plot
 
 ### Tab 1: Conversion Funnel
-![Screenshot 2024-11-15 015931](https://github.com/user-attachments/assets/496267cc-9998-4e58-a5ab-2ac6d72bc280)
-In this example, you can navigate your cursor to the category and stage of interest to see the proportion of customers that remain in the funnel at this stage.
-
+![image](https://github.com/user-attachments/assets/dc6238d6-538b-4810-a6d9-41c2fbe970d2)
+In this tab, you can navigate your cursor to the category and stage of interest to see the proportion of customers that remain in the funnel at this stage. For this example, we illustrate that 57.4% of customers who clicked through the product lists for apparel end up checking out their items. This number is also 68.7% the amount of those who view the product details.
 
 ### Tab 2: Conversion Rate by Channel
-[guide]
+![image](https://github.com/user-attachments/assets/3b9064c5-52e8-4598-a2f4-367478748476)
+In this tab, we plot out the total amount of conversions that each marketing channel successfully makes, and for each channel drill it down further to show the proportion for each channel by category. 
+
+We can also have a detailed look at the actual proportion each product category occupies in each channel. For example, clicking the "CPC" region in the inner circle yields the following plot:
+
+![image](https://github.com/user-attachments/assets/8d86fa72-361a-4c00-8930-df707ff28c49)
 
 ### Tab 3: Optimising Inventory Levels
 Here, you are required to select a `StockCode` from the dropdown menu
