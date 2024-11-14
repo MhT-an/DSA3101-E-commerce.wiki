@@ -33,4 +33,4 @@
 - **Prophet Model**:
   - **Plotting of Seasonal Component**: To visualize how Prophet interprets the seasonality.
   - **Compare with Observed Seasonality**: Overlay the seasonal pattern from Prophet with observed data to see if it aligns with actual seasonal peaks and troughs.
-  - **Interpretation**: Prophet model performs best with time series that have strong seasonal effects and several seasons of historical data. Since the dataset lacked several seasons, some bias correction was applied to resolve misleading trends. The end result saw seasonality captured and aligned nicely with observed pattern.
+  - **Interpretation**: Should the overlay display similar patterns, it would mean that the model is able to give an accurate forecast of future sales.
