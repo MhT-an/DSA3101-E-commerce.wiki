@@ -11,3 +11,5 @@ To build the dashboard app,
 
 This application should be able to be easily maintained, as data is retrieved in a rather unsophisticated fashion. 
 The dashboard is simple enough for there to be possible new functionality added to it in the future.
+
+## Navigating the dashboard
