@@ -4,7 +4,7 @@
 * [Data Understanding](https://github.com/MhT-an/DSA3101-E-commerce/wiki/Data-Understanding)
 * [Data Preparation](https://github.com/MhT-an/DSA3101-E-commerce/wiki/Data-Preparation)
 * [Modeling](https://github.com/MhT-an/DSA3101-E-commerce/wiki/Modeling)
-* [Evaluation](https://github.com/MhT-an/DSA3101-E-commerce/wiki/Evaluation)
+* [Model Evaluation](https://github.com/MhT-an/DSA3101-E-commerce/wiki/Model-Evaluation)
 * [Deployment](https://github.com/MhT-an/DSA3101-E-commerce/wiki/Deployment)
 * [Technical Implementation](https://github.com/MhT-an/DSA3101-E-commerce/wiki/Technical-Implementation)
 * [Analytical Findings](https://github.com/MhT-an/DSA3101-E-commerce/wiki/Analytical-Findings)
