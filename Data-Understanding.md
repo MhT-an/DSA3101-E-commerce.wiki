@@ -70,3 +70,18 @@ The **Google Analytics dataset**, especially the product-level data, poses signi
 
 
 ## Initial Data Exploration Findings
+
+### Online Retail Dataset
+
+### Google Analytics Dataset
+
+## **1. Revenue and Traffic Overview**
+- **Total Revenue**: $1.74 million
+- **Total Visitors**: 359,000
+- **Conversion Rate**: 2.8%
+
+## **2. Customer Demographics and Geography**
+- **Geographical Dominance**: The United States accounts for **94% of total sales**, with **California, New York, and Illinois** contributing to over **40% of the revenue** for the top performing products.
+- **Revenue-Generating Products in the United States**: The top 3 categories—**Apparel, Office, and Accessories**—collectively generate over **60% of the revenue**. These product categories should be prioritized in targeted marketing campaigns.
+
+<img src="https://github.com/user-attachments/assets/a9934941-729f-461b-926a-8b8dfc70424d" width="800" />
