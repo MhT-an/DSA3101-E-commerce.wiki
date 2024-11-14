@@ -1,3 +1,5 @@
+# AQ1: Customer Purchase Behavior
+
 ## Key Insights
 **Revenue and Traffic Overview**:
 - **Total Revenue**: $1.74 million
@@ -46,3 +48,22 @@
 * **Revenue Growth**: By optimizing customer engagement, sales funnels, and product performance, businesses can identify opportunities for growth and maximize revenue potential.
 * **Customer Retention**: By understanding customer behavior and tailoring experiences, businesses can improve retention and foster loyalty, ensuring long-term profitability.
 * **Operational Efficiency**: Predictive analytics helps businesses streamline inventory management, optimize pricing, and target marketing efforts more effectively, leading to better operational efficiency.
+
+#AQ2
+
+
+
+#AQ3
+
+
+
+#BQ1
+
+
+
+#BQ2
+
+
+
+
+#BQ3
