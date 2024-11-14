@@ -73,5 +73,5 @@ The project targets **CXOs** seeking strategic guidance for business decisions a
    - **Success**: Improved **price elasticity models**, with at least **Y% increase in sales** for products with optimized pricing.
 
 3. **Improving Supply Chain Efficiency**
-   - **Success**: Reduced **order fulfillment time** by **X%** through optimized warehouse processes and supplier performance improvements.
-   - **Success**: Improved **supplier on-time delivery rate** by **Y%**, reducing bottlenecks and ensuring better product availability.
+   - **Success**: Streamlined order fulfilment and supplier performance, ensuring **faster delivery** and **more consistent product availability** by optimizing warehouse processes and enhancing supplier on-time delivery
+   - **Success**: Reduced inventory holding costs by **maintaining optimal stock levels**, minimizing excess inventory, and ensuring **faster inventory turnover**
