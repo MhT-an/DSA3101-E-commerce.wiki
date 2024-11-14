@@ -10,7 +10,7 @@
   - **criteria**: explanation
 
 - **K-Means clustering**:
-  - **criteria**: K-Means clustering was selected to categorize products based on their descriptions. The goal was to group similar products together, allowing for better analysis of demand, price elasticity, and competition. The optimal number of clusters was determined using the Elbow Method, ensuring effective categorization without overfitting.
+  - **Criteria**: K-Means clustering was selected to categorize products based on their descriptions. The goal was to group similar products together, allowing for better analysis of demand, price elasticity, and competition. The optimal number of clusters was determined using the Elbow Method, ensuring effective categorization without overfitting.
 
 - **Prophet Model**:
   - **Accuracy**: Prophet was chosen for its high accuracy in time series forecasting, especially with seasonal data.
