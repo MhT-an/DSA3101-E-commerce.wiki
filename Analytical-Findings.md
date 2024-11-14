@@ -49,7 +49,15 @@
 * **Customer Retention**: By understanding customer behavior and tailoring experiences, businesses can improve retention and foster loyalty, ensuring long-term profitability.
 * **Operational Efficiency**: Predictive analytics helps businesses streamline inventory management, optimize pricing, and target marketing efforts more effectively, leading to better operational efficiency.
 
+## key insight 2
+[brief exp]
+[visualisation]
+[key benefits]
 
+## key insight 3
+[brief exp]
+[visualisation]
+[key benefits]
 
 
 
@@ -60,14 +68,19 @@ Our demand forecasting model and inventory optimisation algorithm have significa
 
 <img src="https://github.com/user-attachments/assets/4b0506bd-c1cb-4d6d-a967-86989dbcdf0c" width="800" />
 
-### Key Benefits
 * **Enhanced Inventory Efficiency**: Our demand forecasting and inventory optimization models enable businesses to align stock levels with actual demand, reducing overstock and stockouts.
 * **Cost Reduction**: By optimizing reorder points, safety stock, and order quantities, businesses can lower holding costs and minimize stockouts, leading to significant savings in operational expenses and improved cash flow management.
 * **Improved Customer Satisfaction**: Accurate demand forecasting ensures that high-demand products are consistently available, reducing missed sales opportunities and enhancing customer satisfaction by meeting demand promptly.
 
-## key insight for pricing strategies
 
-## improving supply chain efficiency
+## key insight 2
+[brief exp]
+[visualisation]
+[key benefits]
 
+## key insight 3
+[brief exp]
+[visualisation]
+[key benefits]
 
 
