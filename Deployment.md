@@ -42,7 +42,13 @@ You can hover on the forecasted plot(orange line) and it will show you the 5 key
 5. ROP
 
 ### Tab 4: Demand & Competition
+Similarly, there is also a dropdown menu here where you can Select a Product Category. Should no category be chosen, the plots will show for ALL products.
+![Screenshot 2024-11-14 at 11 54 22 PM](https://github.com/user-attachments/assets/8323891e-81ee-419a-9849-493a3f4449eb)
 
+Otherwise you can choose to filter using the dropdown function. Lets take Hot Water Bottles as an example:
+![Screenshot 2024-11-14 at 11 55 21 PM](https://github.com/user-attachments/assets/fffb1c69-7ed4-4d30-8e7e-42e2d10b0185)
+
+For the first plot, hovering on the scatterplot will display the key features of a particular product in the Hot Water Bottles category. For the remaining 3 plots below, they are pretty intuitive.
 
 ### Tab 5: Peak Order Placement Periods
 
