@@ -48,7 +48,7 @@ Similarly, there is also a dropdown menu here where you can Select a Product Cat
 Otherwise you can choose to filter using the dropdown function. Lets take Hot Water Bottles as an example:
 ![Screenshot 2024-11-14 at 11 55 21 PM](https://github.com/user-attachments/assets/fffb1c69-7ed4-4d30-8e7e-42e2d10b0185)
 
-For the first plot, hovering on the scatterplot will display the key features of a particular product in the Hot Water Bottles category. For the remaining 3 plots below, they are pretty intuitive.
+For the first plot, hovering on the scatterplot will display the key features of a particular product in the Hot Water Bottles category. For the remaining 3 plots in the same tab, they are pretty intuitive.
 
 ### Tab 5: Peak Order Placement Periods
 
