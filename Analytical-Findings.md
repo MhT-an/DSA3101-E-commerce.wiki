@@ -1,22 +1,11 @@
 # Customer Behavior & Sales Analysis
 
-## **1. Revenue and Traffic Overview**
-- **Total Revenue**: $1.74 million
-- **Total Visitors**: 359,000
-- **Conversion Rate**: 2.8%
-
-## **2. Customer Demographics and Geography**
-- **Geographical Dominance**: The United States accounts for **94% of total sales**, with **California, New York, and Illinois** contributing to over **40% of the revenue** for the top performing products.
-- **Revenue-Generating Products in the United States**: The top 3 categories—**Apparel, Office, and Accessories**—collectively generate over **60% of the revenue**. These product categories should be prioritized in targeted marketing campaigns.
-
-<img src="https://github.com/user-attachments/assets/a9934941-729f-461b-926a-8b8dfc70424d" width="800" />
-
-## **3. Seasonal Trends**
+## **1. Seasonal Trends**
 - **Sales Peaks**: Significant sales spikes occur during **year-end** and **April**, particularly in **Apparel** and **Accessories**, where sales are **2x higher** than typical months. This insight suggests the need to design **targeted discounts and marketing campaigns** well in advance of these high-potential periods to optimize sales.
 
 <img src="https://github.com/user-attachments/assets/47f4e7bd-afda-4572-a7c5-000fec3fdb0f" width="700" />
 
-## **4. Drop-off and Engagement Issues**
+## **2. Drop-off and Engagement Issues**
 - **Product Detail View Drop-off**: There is a concerning **80% drop-off rate** from **product detail views** to **checkout**, highlighting the need for **customer engagement strategies** to guide users through the purchase funnel and address any friction points in the process.
 
 <img src="https://github.com/user-attachments/assets/70ca4584-b7e3-4cc2-b34c-d1928ffecf13" width="700" />
@@ -25,7 +14,7 @@
 
 <img src="https://github.com/user-attachments/assets/a9fd47ac-6473-45a4-b2bc-f5062ff77784" width="700"/>
 
-## **5. Customer Segmentation**
+## **3. Customer Segmentation**
 - **'Browsers On-A-Budget’ cluster**: Characterized by low product revenue and low total page views. They occasionally visit site but likely price-sensitive, making fewer purchases or browsing for deals. Recommendation: This group could respond well to organic content marketing strategies, such as SEO-driven blog posts or social media content highlighting discounts or value for money. This approach is cost-effective and builds trust with users who may be hesitant to buy.
 - **‘Casual Consumers’ cluster**: Characterized by moderate product revenue and moderate page views. They buy from time to time, likely when something catches their eye. Recommendation: Cost per mile advertising, especially on social media or targeted ad networks, would effectively keep the brand top-of-mind for this audience. They may not engage actively but might convert if they see an ad at the right moment.
 - **‘Value Valorants’ cluster**: Characterized by low-moderate product revenue and high page views. They are highly engaged in browsing and likely comparing prices and evaluating products. Recommendation: Referral marketing can be effective for this group, as they might respond positively to peer recommendations. Offering incentives for referrals can encourage conversions, as these shoppers are likely looking for reassurances about value.
@@ -35,7 +24,7 @@
 
 
 
-## **6. High Churn rates across the US states**
+## **4. High Churn rates across the US states**
 **Average Churn rates**: 87.22%
 
 States with the largest customer base and high churn rates: 
@@ -52,7 +41,7 @@ We recommend to focus on states like California and New York that have the large
 
 In addition to these, we can adopt other best practices like offering personalised incentives, enhancing customer support and conducting customer feedback surveys.
 
-## **7. Affiliate and CPM are the most impactful marketing channels**
+## **5. Affiliate and CPM are the most impactful marketing channels**
 
 Marketing channel with the highest ROI (1447.2%) is **affiliate** marketing, delivering $14 of revenue for each dollar spent.
 However, affiliate marketing accounts for less than 0.2% of total revenue ($638) from marketing channels.
@@ -67,7 +56,7 @@ Recommendations
 - Cut losses and **disinvest in CPC** marketing solutions as they are losing money.
 - **Untapped potential** in affiliate marketing as it has a high ROI but makes up a low proportion of revenue
 
-## **8. AW-accessories marketing campaign is the most successful**
+## **6. AW-accessories marketing campaign is the most successful**
 
 **Average Order Value**: increase of 9.7%
 **Conversion Rate**: increase of 38.5%
