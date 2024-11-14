@@ -7,9 +7,6 @@
 
 ## **2. Drop-off and Engagement Issues**
 - **Product Detail View Drop-off**: There is a concerning **80% drop-off rate** from **product detail views** to **checkout**, highlighting the need for **customer engagement strategies** to guide users through the purchase funnel and address any friction points in the process.
-
-<img src="https://github.com/user-attachments/assets/70ca4584-b7e3-4cc2-b34c-d1928ffecf13" width="700" />
-
 - **Behavioral Insights**: **Purchasers** tend to visit the site **2.02 times more**, spend **15 minutes more** on the website, and view **28.68 more pages** on average compared to non-purchasers. This emphasizes the importance of **re-targeting strategies**, **content personalization**, and **optimizing product pages** to increase conversion rates.
 
 <img src="https://github.com/user-attachments/assets/a9fd47ac-6473-45a4-b2bc-f5062ff77784" width="700"/>
