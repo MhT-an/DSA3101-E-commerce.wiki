@@ -78,9 +78,13 @@ Our demand forecasting model and inventory optimisation algorithm have significa
 [visualisation]
 [key benefits]
 
-## key insight 3
-[brief exp]
-[visualisation]
-[key benefits]
+## 3. Peak Order Placement in Q4
+This insight identifies Q4, particularly in November and December, as the period with the highest order volume. This could be largely driven by key sales events like Singles' Day (11.11), Black Friday and the holiday season. These seasonal spikes in demand require specific inventory and fulfilment strategies to ensure product availability and minimise delays.
+
+![monthofyear](https://github.com/user-attachments/assets/fa50f4be-b02a-46b3-a82c-12b247629d6e)
+
+* **Inventory Readiness**: By understanding the peak demand periods, inventory can be optimised in advance to avoid stockout and fulfil orders promptly during Q4 sales events.
+* **Reduced Lead Times**: Preparation for Q4 demand spikes helps reduce lead times by ensuring warehouses are stocked and order fulfilment processes are ready to handle increased demand.
+* **Increased Customer Satisfaction**: Ensuring product availability during these peak periods boosts customer satisfaction and helps maximise sales opportunities.
 
 
