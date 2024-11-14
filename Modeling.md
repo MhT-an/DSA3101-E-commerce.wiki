@@ -17,6 +17,7 @@
 
 - **K-Means clustering**:
   - An unsupervised machine learning algorithm used to group similar items into clusters based on feature similarity.
+  - Subgroup A, Question 1: It was coupled with principal component analysis to segment customers based on their purchasing behaviour, hence allowing us to attribute traits to each group and recommend targetted strategies accordingly. (Ervin)
   - Subgroup B, Question 2: It was applied to categorize products into distinct groups based on their descriptions, enabling a deeper understanding of product similarities and facilitating demand analysis by category. (Arushi)
 
 - **Prophet Model**:
