@@ -7,14 +7,14 @@ Kaggle is an online platform that hosts a wide variety of datasets across numero
 
 **Collection Method:**
 
-Direct Download: Kaggle allows users to browse and download datasets via the website. After logging in, datasets can be downloaded directly as ZIP files.
+Direct download - Kaggle allows users to browse and download datasets via the website. After logging in, datasets can be downloaded directly as ZIP files.
 
 ### **2. Google BigQuery Data Source (Google Analytics Dataset)**
 Google BigQuery is a fully-managed, serverless cloud data warehouse designed to handle large-scale data analysis. It allows users to run SQL-like queries over vast amounts of data, often from publicly available sources. BigQuery supports real-time querying, aggregations, and joins on datasets of varying sizes, making it suitable for in-depth data analytics and business intelligence.
 
 **Collection Method:**
 
-SQL Queries: Data from BigQuery is accessed through SQL queries, which can be executed either through the web interface, Python (via the google-cloud-bigquery package), or other supported platforms. Google provides public datasets that users can query directly using SQL.
+SQL queries - Data from BigQuery is accessed through SQL queries, which can be executed either through the web interface, Python (via the google-cloud-bigquery package), or other supported platforms. Google provides public datasets that users can query directly using SQL.
 Google Analytics Data: For example, datasets from Google Analytics (such as user sessions, pageviews, and transaction data) can be accessed to analyze web traffic patterns and user behavior.
 
 
@@ -28,17 +28,17 @@ When analyzing datasets from any source, ensuring data quality is critical for o
 
 ### Online Retail Dataset:
 The **Online Retail dataset** generally exhibits good quality, but it contains a few inconsistencies and issues that require attention:
-1. **Canceled Orders**: Canceled orders have different invoice numbers than the original order, making it harder to correlate related transactions.
-2. **Zero Order Values**: Some invoices have an order value of 0, which may indicate incomplete or erroneous records.
-3. **Product Description**: The product descriptions are inconsistent, with some entries missing or having non-standardized values.
-4. **Logic Errors**: Several data logic errors, such as incorrect timestamps or outliers, needed careful inspection to ensure the data's integrity.
+1. **Canceled orders**: Canceled orders have different invoice numbers than the original order, making it harder to correlate related transactions.
+2. **Zero order values**: Some invoices have an order value of 0, which may indicate incomplete or erroneous records.
+3. **Product description**: The product descriptions are inconsistent, with some entries missing or having non-standardized values.
+4. **Logic errors**: Several data logic errors, such as incorrect timestamps or outliers, needed careful inspection to ensure the data's integrity.
 
 ### Google Analytics Dataset:
 The **Google Analytics dataset**, especially the product-level data, poses significant challenges due to its nested structure:
-1. **Nested JSON Columns**: The `hits.product` table contains nested JSON arrays, where each session may have multiple product interactions, leading to data redundancy and difficulty in aggregating metrics.
-2. **Multiple Product Hits**: A single visit can generate multiple rows for each product, potentially overcounting product views, transactions, or revenue.
-3. **Inconsistent Product and Revenue Mapping**: Some product hits are not associated with revenue or transaction data, resulting in incomplete records.
-4. **Product Duplication**: The same product might appear multiple times within the same session, inflating the product count and transaction metrics.
+1. **Nested JSON columns**: The `hits.product` table contains nested JSON arrays, where each session may have multiple product interactions, leading to data redundancy and difficulty in aggregating metrics.
+2. **Multiple product hits**: A single visit can generate multiple rows for each product, potentially overcounting product views, transactions, or revenue.
+3. **Inconsistent product and revenue mapping**: Some product hits are not associated with revenue or transaction data, resulting in incomplete records.
+4. **Product duplication**: The same product might appear multiple times within the same session, inflating the product count and transaction metrics.
 
 
 ## Data Dictionary
