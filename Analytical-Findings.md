@@ -97,10 +97,14 @@ Our demand forecasting model and inventory optimisation algorithm have significa
 * **Improved Customer Satisfaction**: Accurate demand forecasting ensures that high-demand products are consistently available, reducing missed sales opportunities and enhancing customer satisfaction by meeting demand promptly.
 
 
-## key insight 2
-[brief exp]
-[visualisation]
-[key benefits]
+## Dynamic Pricing Model is rooted in economic principle
+The model’s pricing recommendations are rooted in economic principles, suggesting higher prices in low-competition, low-elasticity markets, while recommending price cuts for products in high-competition, high-elasticity markets to remain competitive and maximise revenue. The visualisations effectively illustrate these dynamics, providing a clear link between economic theory and the model’s practical pricing strategies.
+
+![image](https://github.com/user-attachments/assets/5f862424-98f5-459f-98d1-2ead9f0cfa84)
+
+* **Maximized Revenue**: By adjusting prices based on demand sensitivity (elasticity) and competition levels, the model helps capture optimal revenue for each product category.
+* **Competitive Advantage**: The model enables strategic price reductions in high-competition markets, helping the company retain market share and stay competitive without sacrificing too much profitability.
+* **Data-Driven Decision Making**: Using price elasticity and competition data, the model provides insights for more informed, precise pricing adjustments, reducing guesswork.
 
 ## 3. Peak Order Placement in Q4
 This insight identifies Q4, particularly in November and December, as the period with the highest order volume. This could be largely driven by key sales events like Singles' Day (11.11), Black Friday and the holiday season. These seasonal spikes in demand require specific inventory and fulfilment strategies to ensure product availability and minimise delays.
