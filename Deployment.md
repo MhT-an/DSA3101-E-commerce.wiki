@@ -28,10 +28,10 @@ In the landing page, you will be able to see 5 tabs on the left. By default you 
 [guide]
 
 ### Tab 3: Optimising Inventory Levels
-Here, you are required to select a StockCode from the dropdown menu
+Here, you are required to select a `StockCode` from the dropdown menu
 ![Screenshot 2024-11-14 at 11 44 21 PM](https://github.com/user-attachments/assets/cdf7409d-caf5-4765-8a35-f81b5b4f0a8f)
 
-If I chose StockCode 84879, it will look like this:
+If I chose `StockCode` 84879, it will look like this:
 ![Screenshot 2024-11-14 at 11 45 32 PM](https://github.com/user-attachments/assets/4a9a4dd7-ae38-485b-afec-717b3e57348d)
 
 You can hover on the forecasted plot(orange line) and it will show you the 5 key components:
@@ -42,15 +42,19 @@ You can hover on the forecasted plot(orange line) and it will show you the 5 key
 5. ROP
 
 ### Tab 4: Demand & Competition
-Similarly, there is also a dropdown menu here where you can Select a Product Category. Should no category be chosen, the plots will show for ALL products.
+Similarly, there is also a dropdown menu here where you can `Select a Product Category`. Should no category be chosen, the plots will show for ALL products.
 ![Screenshot 2024-11-14 at 11 54 22 PM](https://github.com/user-attachments/assets/8323891e-81ee-419a-9849-493a3f4449eb)
 
-Otherwise you can choose to filter using the dropdown function. Lets take Hot Water Bottles as an example:
+Otherwise you can choose to filter using the dropdown function. Lets take **Hot Water Bottles** as an example:
 ![Screenshot 2024-11-14 at 11 55 21 PM](https://github.com/user-attachments/assets/fffb1c69-7ed4-4d30-8e7e-42e2d10b0185)
 
-For the first plot, hovering on the scatterplot will display the key features of a particular product in the Hot Water Bottles category. For the remaining 3 plots in the same tab, they are pretty intuitive.
+For the first plot, hovering on the scatterplot will display the key features of a particular product in the **Hot Water Bottles** category. For the remaining 3 plots in the same tab, they are pretty intuitive.
 
 ### Tab 5: Peak Order Placement Periods
+![Screenshot 2024-11-15 at 12 07 05 AM](https://github.com/user-attachments/assets/6b19cf04-b912-4b2a-a86a-830815943f44)
 
+Likewise for Tab 5, plots here are intuitive and easy to comprehend.
+
+**Feel free to play around ! ☺**
 
 
