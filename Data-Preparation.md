@@ -38,6 +38,7 @@ The products were categorised into demand levels (Low, Medium, High) based on th
 
 ### Final Dataset Structure
 Initial Dataset:
+
 ![Screenshot 2024-11-14 at 5 12 29 PM](https://github.com/user-attachments/assets/e66a3ad5-f53c-406b-b627-dc199aa5dec5)
 
 Final Dataset:
