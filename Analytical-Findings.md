@@ -51,6 +51,7 @@
 
 ## High Churn rates across the US states
 Average Churn rates: 87.22%
+
 States with the largest customer base and high churn rates: 
 - California (3041 customers, 88.19%) 
 - New York (1290 customers, 91.78%)
