@@ -10,7 +10,7 @@ To build the dashboard app,
 To run the notebooks container,
 1. Navigate to the Notebooks directory by running `cd Notebooks` in the command line.
 2. Build the image by running `docker build -t notebook-service` in the Notebooks directory.
-3. Build the container by running the image you just built on Docker Desktop.
+3. Build the container by running `docker run --rm -v "$(pwd)/notebooks:/app" notebook-runner`.
 4. Sit back, relax, and wait for the notebooks to run with their respective outputs printed!
 
 ## **Monitoring and Maintenance**
