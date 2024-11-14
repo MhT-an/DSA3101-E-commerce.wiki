@@ -1,6 +1,9 @@
 ## Evaluation of Model Performance Against Business Objectives
 
-- **K-means Clustering**
+- **K-means Clustering Clustering Model**
+  - The K-Means clustering model effectively supported business objectives by categorizing products into 8 meaningful clusters, such as "Storage & Lunch Boxes" and "Kitchen Items," which enhanced revenue through targeted promotions, increasing category-specific sales. It also improved market competitiveness by enabling precise benchmarking and competitive pricing within specific clusters, as those products are related to each other. Overall, the model provided actionable insights to optimize pricing, marketing, and customer experience.
+
+- **K-Means customer segmentation model**
   - The customer segmentation model’s performance aligns with our business objectives by identifying distinct customer groups based on purchasing behavior and engagement metrics, which allows for targeted marketing strategies. By associating each of the four k-means clusters with specific marketing channels (e.g., organic, CPC, referrals), the model supports more cost-effective and personalized marketing approaches. This segmentation strategy also helps improve customer satisfaction and retention by tailoring engagement efforts, hence driving higher revenue and meeting the objective of maximizing profitability.
 
 - **Prophet**
@@ -10,6 +13,9 @@
 
 - **Feature selection and scalability** - The model may not incorporate all relevant factors influencing customer behavior, such as social media activity or competitor pricing. This could result in less accurate segments. Additionally, k-means may struggle to scale with larger datasets or more complex, non-linear relationships in the data.
 
+
+
+TBC:
 - **Lack of Granular Customer Data** - Customer segmentation did not account for more detailed customer demographics (e.g., age, gender, income level) or psychographics (e.g., lifestyle, preferences) due to data limitation.
 
 - **Insufficient Insights into Purchase Drivers** - The current dataset doesn’t include customer feedback or qualitative data, which could provide valuable context on why customers make purchases in certain categories or during specific times.
