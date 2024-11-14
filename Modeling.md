@@ -10,8 +10,8 @@
 
 - **Prophet Model**:
   - **Accuracy**: Prophet was chosen for its high accuracy in time series forecasting, especially with seasonal data.
-  - **Handling of Missing Data**: Handles gaps in data effectively, making it robust for our dataset.
-  - **Ease of Use**: Provides an intuitive API and requires less preprocessing.
+  - **Handling of missing data**: Handles gaps in data effectively, making it robust for our dataset.
+  - **Ease of use**: Provides an intuitive API and requires less preprocessing.
 
 ## Description of the Chosen Models
 
