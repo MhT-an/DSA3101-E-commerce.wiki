@@ -28,17 +28,17 @@ When analyzing datasets from any source, ensuring data quality is critical for o
 
 ### Online Retail Dataset:
 The **Online Retail dataset** generally exhibits good quality, but it contains a few inconsistencies and issues that require attention:
-1. **Canceled orders**: Canceled orders have different invoice numbers than the original order, making it harder to correlate related transactions.
-2. **Zero order values**: Some invoices have an order value of 0, which may indicate incomplete or erroneous records.
-3. **Product description**: The product descriptions are inconsistent, with some entries missing or having non-standardized values.
-4. **Logic errors**: Several data logic errors, such as incorrect timestamps or outliers, needed careful inspection to ensure the data's integrity.
+1. **Canceled orders** i.e. rows with different invoice numbers than the original order, making it harder to correlate related transactions
+2. **Zero order values** i.e. rows that have invoices with an order value of 0, which may indicate incomplete or erroneous records
+3. **Inconsistent product description** i.e. some entries missing or having non-standardized values
+4. **Logic errors** e.g. incorrect timestamps or outliers, which need careful inspection to ensure the data's integrity
 
 ### Google Analytics Dataset:
 The **Google Analytics dataset**, especially the product-level data, poses significant challenges due to its nested structure:
-1. **Nested JSON columns**: The `hits.product` table contains nested JSON arrays, where each session may have multiple product interactions, leading to data redundancy and difficulty in aggregating metrics.
-2. **Multiple product hits**: A single visit can generate multiple rows for each product, potentially overcounting product views, transactions, or revenue.
-3. **Inconsistent product and revenue mapping**: Some product hits are not associated with revenue or transaction data, resulting in incomplete records.
-4. **Product duplication**: The same product might appear multiple times within the same session, inflating the product count and transaction metrics.
+1. **Nested JSON columns** particularly in the `hits.product` table contains nested JSON arrays, where each session may have multiple product interactions, leading to data redundancy and difficulty in aggregating metrics
+2. **Multiple product hits** as a single visit can generate multiple rows for each product, potentially overcounting product views, transactions, or revenue
+3. **Inconsistent product and revenue mapping** as some product hits are not associated with revenue or transaction data, resulting in incomplete records
+4. **Product duplication** as the same product might appear multiple times within the same session, inflating the product count and transaction metrics
 
 
 ## Data Dictionary
@@ -81,7 +81,7 @@ The **Google Analytics dataset**, especially the product-level data, poses signi
 - **Conversion Rate**: 2.8%
 
 ## **2. Customer Demographics and Geography**
-- **Geographical Dominance**: The United States accounts for **94% of total sales**, with **California, New York, and Illinois** contributing to over **40% of the revenue** for the top performing products.
-- **Revenue-Generating Products in the United States**: The top 3 categories—**Apparel, Office, and Accessories**—collectively generate over **60% of the revenue**. These product categories should be prioritized in targeted marketing campaigns.
+- The United States accounts for **94% of total sales**, with **California, New York, and Illinois** contributing to over **40% of the revenue** for the top performing products.
+- Zooming into the revenue-generating products in the US, the top 3 categories—**Apparel, Office, and Accessories**—collectively generate over **60% of the revenue**. These product categories should be prioritized in targeted marketing campaigns.
 
 <img src="https://github.com/user-attachments/assets/a9934941-729f-461b-926a-8b8dfc70424d" width="800" />
