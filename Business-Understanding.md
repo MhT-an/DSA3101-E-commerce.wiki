@@ -65,13 +65,14 @@ The project targets **CXOs** seeking strategic guidance for business decisions a
 ### **Success Criteria for Subgroup B: Inventory Management and Pricing Optimization**
 
 1. **Optimizing Inventory Levels**
-  - **Success**: Generated a demand forecasting model to accurately analyze and predict demand patterns for a single product, enabling data-driven inventory optimization
-  - **Success**: Improved **inventory turnover ratio** by **12.9%**, ensuring products are available without overstocking
+   - **Success**: Generated a demand forecasting model to accurately analyze and predict demand patterns for a single product, enabling data-driven inventory optimization
+   - **Success**: Improved **inventory turnover ratio** by **12.9%**, ensuring products are available without overstocking
 
 
 2. **Effective Pricing Strategies**
    - **Target**: Align pricing adjustments with prevailing economic and market trends to ensure competitiveness and value perception.
-   - **Success**: Achieved 40% correlation between price changes and key market indicators like competitor pricing. Additionally, received a 28% correlation between price changes and price elasticity to reflect consumer sensitivity in pricing decisions.
+   - **Success**: Achieved 40% correlation between price changes and key market indicators like competitor pricing. 
+   - **Success**: Received a 28% correlation between price changes and price elasticity to reflect consumer sensitivity in pricing decisions.
 
 3. **Improving Supply Chain Efficiency**
    - **Success**: Streamlined order fulfilment and supplier performance, ensuring **faster delivery** and **more consistent product availability** by optimizing warehouse processes and enhancing supplier on-time delivery
