@@ -17,7 +17,7 @@
    - Engaging **frequent high-value** customers can help to **boost sales and improve turnover rates** for low velocity products. **Targeted marketing campaigns** can be designed to offer exclusive discounts and bundled deals where low velocity products are paired with previously purchased items. **Direct communication** through personalised notifications can further drive interest while cross-selling and upselling strategies can encourage this group of customers to purchase related low-velocity products.
 
 6. **Emphasize Revenue Optimization by setting dynamic prices**:
-  - The model enables the business to set prices based on real data—adjusting prices when demand is high to capture more revenue and lowering prices in competitive or price-sensitive markets to attract more customers. This data-driven approach can lead to higher profitability than a fixed pricing model.
+   - The model enables the business to set prices based on real data—adjusting prices when demand is high to capture more revenue and lowering prices in competitive or price-sensitive markets to attract more customers. This data-driven approach can lead to higher profitability than a fixed pricing model.
 
 ---
 
