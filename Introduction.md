@@ -14,7 +14,7 @@ Customer Behavior and Sales Analysis
 | Name | Contribution |
 | ------------- | ------------- |
 | Ervin  | Content Cell  |
-| Ming Hui | Cleaned Online Retail dataset <br> Analysed historical Sales data to identify & highlight actionable insights |
+| Ming Hui | Cleaned Online Retail dataset <br> Analysed historical Sales data to identify trend & highlight actionable insights |
 | Gregory  | Calculated customer churn and retention rates, created visualisations for cohort analysis  |
 | Jia Quan  | Content Cell  |
 | Abner  | Prepared queries for customer behaviour dataset <br> Set up Dockerfile & related items <br> Set up interactive dashboard |
