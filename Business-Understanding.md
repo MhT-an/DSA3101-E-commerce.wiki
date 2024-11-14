@@ -57,8 +57,8 @@ The project targets **CXOs** seeking strategic guidance for business decisions a
    - **Success**: Creating a cohort analysis for retention rates to closer examine the retention strategies for under-performing months.
 
 3. **Effectiveness of Marketing Channels and Campaigns**
-   - **Success**: Clear identification of the top **1-3 most profitable marketing channels** based on ROI analysis (e.g., email marketing, social ads).
-   - **Success**: At least **X% increase in sales** from top-performing campaigns after optimization recommendations are implemented.
+   - **Success**: Clear identification of the top **1-3 most profitable marketing channels** based on ROI analysis (e.g., affiliate, referral).
+   - **Success**: Identify most successful marketing campaigns using metrics such as average order value and conversion rate.
 
 ---
 
