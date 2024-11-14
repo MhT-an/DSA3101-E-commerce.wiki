@@ -52,7 +52,7 @@ The project targets **CXOs** seeking strategic guidance for business decisions a
    - **Success**: Identified 6 key behavioral patterns (e.g., seasonality, product preferences, purchasing frequency) that impact customer buying decisions.
    - **Success**: Creation of accurate customer segments (e.g., high-value, frequent buyers, one-time purchasers) based on purchasing behavior.
 
-2. **Improving Customer Retention and Lifetime Value**
+2. **Reducing Customer Churn and Improving Customer Retention**
    - **Success**: Identified the key locations by number of customers where churn rate is high.
    - **Success**: Creating a cohort analysis for retention rates to closer examine the retention strategies for under-performing months.
 
