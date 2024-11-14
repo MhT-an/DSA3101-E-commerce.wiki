@@ -13,3 +13,6 @@ This application should be able to be easily maintained, as data is retrieved in
 The dashboard is simple enough for there to be possible new functionality added to it in the future.
 
 ## **Navigating the Dashboard**
+
+#### Landing Page
+![Screenshot 2024-11-14 at 11 32 10 PM](https://github.com/user-attachments/assets/5ba83f2b-e203-46f9-9165-2492c6eb0efd)
