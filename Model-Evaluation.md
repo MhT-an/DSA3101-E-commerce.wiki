@@ -12,9 +12,9 @@
   - Neural networks can be used to support predictive modeling and adaptive control. Furthermore, natural language processing and time series analysis could improve the model’s ability to capture complex and dynamic patterns in data. Autoencoders can also be used to predict customer behaviour, sales, and customer churn. This is particularly useful for anomaly detection as their ability to learn data representations and reconstruct inputs can be tapped upon.
   - Perform sentiment analysis on customers’ reviews using NLP tools (e.g. NLTK, spaCy) to preprocess text. Combining sentiment scores with customer segments can reveal which groups are most or least satisfied, hence help redirect retention efforts where needed.
 
-## K-means Clustering Model
+## K-means Product Categorization Model
 **Evaluation of Model Performance Against Business Objectives**:
-  - The k-means clustering model effectively supported business objectives by categorizing products into 8 meaningful clusters, such as "Storage & Lunch Boxes" and "Kitchen Items," which improved market competitiveness by enabling precise benchmarking and competitive pricing within specific clusters, hence calculating competition of products to those related to them. Overall, the model provided actionable insights to optimize pricing, marketing, and customer experience.
+  - The k-means clustering model effectively supported business objectives by categorizing products into 8 meaningful clusters, such as "Storage & Lunch Boxes" and "Kitchen Items," which improved market competitiveness by enabling precise benchmarking and competitive pricing within specific clusters, hence calculating competition of products to those related to them. Overall, the model provided actionable insights to optimise pricing, marketing, and customer experience.
 
 **Limitations of Current Approach**:
   - K-means clustering operates under the assumption that clusters are spherical, meaning data points within each cluster are distributed evenly around the cluster centroid. Hence it might assume that all categories have equal items, where that might not be the case. Some categories such as "Funny metal signs" or "Hot water bottles" might be more specific and have objects of the same kind rather than categories such as "Vintage Gift items" which is less specific and might have 2-3 kinds of items.
