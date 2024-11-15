@@ -21,4 +21,3 @@ Click on any of the topics to find out more:
 * [Future Work](https://github.com/MhT-an/DSA3101-E-commerce/wiki/Future-Work)
 * [Lessons Learnt](https://github.com/MhT-an/DSA3101-E-commerce/wiki/Lessons-Learnt)
 * [References](https://github.com/MhT-an/DSA3101-E-commerce/wiki/References)
-* [Appendices](https://github.com/MhT-an/DSA3101-E-commerce/wiki/Appendices)
