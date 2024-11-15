@@ -56,6 +56,7 @@ The **Google Analytics dataset**, especially the product-level data, poses signi
 | `date`                                 | Date of the transaction or session.                                                                   |
 | `visitStartTime`                       | The visit timestamp (expressed as POSIX time).|
 | `device.deviceCategory`                | Device type which the user accessed the site.                                                        |
+| `trafficSource.medium`                 | The medium of the traffic source. Could be "organic", "cpc", "cpm", "referral", "affiliate".                                     |
 | `trafficSource.source`                 | The source of the traffic source. Could be the name of the search engine, the referring hostname, or a value of the utm_source URL parameter.                                       |
 | `geoNetwork.continent`                 | Continent from which the user accessed the site.                                                      |
 | `geoNetwork.subContinent`              | Subcontinent from which the user accessed the site.                                                   |
@@ -73,6 +74,7 @@ The **Google Analytics dataset**, especially the product-level data, poses signi
 | `totals.sessionQualityDim`             | Quality score of the session, as determined by Google Analytics.                                      |
 | `totals.totalTransactionRevenue`       | Total transaction revenue for the session, divided by 1,000,000 in the query.                         |
 | `totals.transactions`                  | Number of transactions in the session.                                                                |
+| `totals.bounces`                  | Number of bounces in the session.                                                             |
 
 
 
