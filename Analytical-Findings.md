@@ -17,8 +17,7 @@
 - **‘Value Valorants’ cluster**: Characterized by low-moderate product revenue and high page views. They are highly engaged in browsing and likely comparing prices and evaluating products.
 - **‘Luxurious Loyalists’ cluster**: Characterized by high product revenue and moderate-high page views. They are loyal customers who make regular, high-value purchases.
 
-
-
+![KMeansClusters](https://github.com/user-attachments/assets/01d64575-9ed5-4b98-9802-41d96ab6d2db)
 
 
 ## **4. High Churn rates across the US states**
