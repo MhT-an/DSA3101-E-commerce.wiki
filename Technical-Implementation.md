@@ -71,3 +71,31 @@ Each main folder contains files or subfolders dedicated to specific tasks. Below
 **src:** Core application files.
 
 ## Dependency Management
+
+Used python libraries can be found in `requirements.txt`
+
+```plaintext
+# Core Libraries
+certifi==2024.8.30               # MPL-2.0
+dash==2.18.2                     # MIT
+google-cloud-bigquery==3.26.0    # Apache-2.0
+google-cloud-bigquery-storage==2.27.0 # Apache-2.0
+jupyter==1.1.1                   # BSD-2-Clause AND BSD-3-Clause
+kaggle                           # No version specified
+
+# Data Analysis and Visualization
+matplotlib==3.9.2                # PSF-2.0
+matplotlib-inline==0.1.7         # BSD-2-Clause AND BSD-3-Clause
+nbconvert==7.16.4                # BSD-2-Clause AND BSD-3-Clause
+numpy==2.1.3                     # BSD-2-Clause AND BSD-3-Clause
+pandas==2.2.3                    # BSD-2-Clause AND BSD-3-Clause
+plotly==5.24.1                   # MIT
+prophet==1.1.6                   # MIT
+pyarrow==18.0.0                  # Apache-2.0
+python-dotenv==1.0.1             # BSD-2-Clause AND BSD-3-Clause
+requests==2.32.3                 # Apache-2.0
+scikit-learn==1.5.2              # BSD-2-Clause AND BSD-3-Clause
+scipy==1.14.1                    # BSD-2-Clause AND BSD-3-Clause
+seaborn==0.13.2                  # BSD-2-Clause AND BSD-3-Clause
+ucimlrepo                        # No version specified
+```
