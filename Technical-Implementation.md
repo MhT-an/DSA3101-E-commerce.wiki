@@ -1,6 +1,12 @@
 ## Repository Structure
 ```plaintext
-  
+|   .gitattributes 
+|   .gitignore
+|    docker-compose.yml
+|    Dockerfile
+|    README.md
+|    requirements.txt
+|
 +---Notebooks
 |   |   Dockerfile
 |   |   requirements.txt
@@ -33,12 +39,9 @@
 |               Inventory_Efficiency_Optimisation.ipynb
 |               
 \---src
-        .gitattributes 
-        .gitignore
-        docker-compose.yml
-        Dockerfile
-        README.md
-        requirements.txt
+        app.py
+        data_utils.py
+
 ```
 
 Each main folder contains files or subfolders dedicated to specific tasks. Below is an outline:
