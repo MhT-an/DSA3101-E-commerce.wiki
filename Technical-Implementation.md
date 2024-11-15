@@ -49,7 +49,7 @@
 |       |       part2_final_v2.ipynb
 |       |       
 |       \---C.Improving_Efficiency_Of_Supply_Chain
-|               q3_part1&2.ipynb
+|               Inventory_Efficiency_Optimisation.ipynb
 |               
 \---src
         app.py
