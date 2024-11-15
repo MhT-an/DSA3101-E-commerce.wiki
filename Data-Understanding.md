@@ -54,8 +54,7 @@ The **Google Analytics dataset**, especially the product-level data, poses signi
 | `visitId`                              | Unique identifier for each visit/session by a user.                                                   |
 | `visitNumber`                          | Number of times the user has visited the site (incremental with each visit).                          |
 | `date`                                 | Date of the transaction or session.                                                                   |
-| `visitStartTime`                       | The visit timestamp (expressed as POSIX time).
-|
+| `visitStartTime`                       | The visit timestamp (expressed as POSIX time).|
 | `device.deviceCategory`                | Device type which the user accessed the site.                                                        |
 | `trafficSource.source`                 | The source of the traffic source. Could be the name of the search engine, the referring hostname, or a value of the utm_source URL parameter.                                       |
 | `geoNetwork.continent`                 | Continent from which the user accessed the site.                                                      |
