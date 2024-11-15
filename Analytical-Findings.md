@@ -12,10 +12,10 @@
 <img src="https://github.com/user-attachments/assets/a9fd47ac-6473-45a4-b2bc-f5062ff77784" width="700"/>
 
 ## **3. Customer Segmentation**
-- **'Browsers On-A-Budget’ cluster**: Characterized by low product revenue and low total page views. They occasionally visit site but likely price-sensitive, making fewer purchases or browsing for deals. 
-- **‘Casual Consumers’ cluster**: Characterized by moderate product revenue and moderate page views. They buy from time to time, likely when something catches their eye.
-- **‘Value Valorants’ cluster**: Characterized by low-moderate product revenue and high page views. They are highly engaged in browsing and likely comparing prices and evaluating products.
-- **‘Luxurious Loyalists’ cluster**: Characterized by high product revenue and moderate-high page views. They are loyal customers who make regular, high-value purchases.
+- **'Browsers On-A-Budget’ cluster (purple)**: Characterized by low product revenue and low total page views. They occasionally visit site but likely price-sensitive, making fewer purchases or browsing for deals. 
+- **‘Casual Consumers’ cluster (green)**: Characterized by moderate product revenue and moderate page views. They buy from time to time, likely when something catches their eye.
+- **‘Value Valorants’ cluster (yellow)**: Characterized by low-moderate product revenue and high page views. They are highly engaged in browsing and likely comparing prices and evaluating products.
+- **‘Luxurious Loyalists’ cluster (blue)**: Characterized by high product revenue and moderate-high page views. They are loyal customers who make regular, high-value purchases.
 
 ![KMeansClusters](https://github.com/user-attachments/assets/01d64575-9ed5-4b98-9802-41d96ab6d2db)
 
