@@ -101,6 +101,12 @@ The **Google Analytics dataset**, especially the product-level data, poses signi
 - The higher sales volume in the UK may reflect a **larger market size or higher demand** for the products being sold, which could also indicate that the UK market has stronger purchasing power for the products offered in the dataset.
 - The high quantity of sales in the UK could also be attributed to a **more efficient supply chain**, enabling faster and more cost-effective deliveries which could encourage higher purchase volumes.
 
+## **2. Peak Order Placement in Q4**
+
+<img src="https://github.com/user-attachments/assets/fa50f4be-b02a-46b3-a82c-12b247629d6e" width="800"/>
+
+- The period with the highest sales volume is in Q4, particularly in November and December. This could be largely driven by key sales events like Singles' Day (11.11), Black Friday and the holiday season. 
+
 ### Google Analytics Dataset
 
 ## **1. Revenue and Traffic Overview**
