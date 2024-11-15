@@ -44,17 +44,11 @@
 
 ```
 
-Each main folder contains files or subfolders dedicated to specific tasks. Below is an outline:
-
-**data_scripts:** Contains data preparation and loading scripts.
+Each main folder contains files or subfolders dedicated to specific tasks.
 
 **Data_Cleaning:** For preparing datasets.
 
 **Notebooks:** Organized into different analysis modules.
-
-**Customer_Behavior_and_Sales_Analysis:** Customer analysis and marketing effectiveness.
-
-**Inventory_Management_And_Pricing_Optimization:** Inventory and pricing strategies.
 
 **src:** Core application files.
 
