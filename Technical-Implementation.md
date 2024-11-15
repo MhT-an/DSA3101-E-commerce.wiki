@@ -1,24 +1,6 @@
 ## Repository Structure
 ```plaintext
-|   .gitattributes 
-|   .gitignore
-|   docker-compose.yml
-|   Dockerfile
-|   output.txt
-|   README.md
-|   requirements.txt
-|   
-+---data_scripts
-|       app_data.py
-|       cat_cleaning.py
-|       cust_behaviour_loader.py
-|       data_utils.py
-|       Dockerfile
-|       kaggle_data.py
-|       subgrp_a_q3b_data.py
-|       subgrp_a_q3_data.py
-|       uci_data.py
-|       
+  
 +---Notebooks
 |   |   Dockerfile
 |   |   requirements.txt
@@ -46,14 +28,18 @@
 |       |       InventoryOptimisationAlgo.ipynb
 |       |       
 |       +---B.Pricing_Strategies
-|       |       part2_final_v2.ipynb
+|       |       dynamic_pricing_model.ipynb
 |       |       
 |       \---C.Improving_Efficiency_Of_Supply_Chain
 |               Inventory_Efficiency_Optimisation.ipynb
 |               
 \---src
-        app.py
-        data_utils.py
+        .gitattributes 
+        .gitignore
+        docker-compose.yml
+        Dockerfile
+        README.md
+        requirements.txt
 ```
 
 Each main folder contains files or subfolders dedicated to specific tasks. Below is an outline:
