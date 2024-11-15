@@ -12,6 +12,7 @@ To run the notebooks container,
 2. Build the image by running `docker build -t notebook-service .` in the Notebooks directory.
 3. Build the container by running `docker run --rm -v "$(pwd)/notebooks:/app" notebook-service`.
 4. Sit back, relax, and wait for the notebooks to run with their respective outputs printed!
+  - **Note:** The container may take a long time to run (up to 30 minutes) due to the volume of data processing & querying performed.
 
 ## **Monitoring and Maintenance**
 
