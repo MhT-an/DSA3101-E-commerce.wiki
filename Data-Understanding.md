@@ -99,7 +99,7 @@ The **Google Analytics dataset**, especially the product-level data, poses signi
 ![totalquantity](https://github.com/user-attachments/assets/a258e32b-2433-4ee9-a178-4a703d0b9374)
 
 - The higher sales volume in the UK may reflect a **larger market size or higher demand** for the products being sold, which could also indicate that the UK market has stronger purchasing power for the products offered in the dataset.
-- The high quantity of sales in the UK could also be attributed to a more efficient supply chain, enabling faster and more cost-effective deliveries which could encourage higher purchase volumes.
+- The high quantity of sales in the UK could also be attributed to a **more efficient supply chain**, enabling faster and more cost-effective deliveries which could encourage higher purchase volumes.
 
 ### Google Analytics Dataset
 
