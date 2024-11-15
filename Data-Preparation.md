@@ -28,7 +28,7 @@ Aggregate sales and transactions for question specific purpose using advanced SQ
 4. **Error handling** for obvious errors such as erroneous timestamps, negative values, and outliers, using conditional checks and domain knowledge.
 
 
-### Feature Engineering
+### Feature Engineering (Specific to dynamic pricing model)
 
 1. Category
 
