@@ -6,7 +6,6 @@
 |   |   requirements.txt
 |   |   
 |   +---Data_Cleaning
-|   |       Customer Behavior cleaning.ipynb
 |   |       UCI cleaning.ipynb
 |   |    
 |   +---Customer_Behavior_and_Sales_Analysis
