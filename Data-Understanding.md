@@ -58,6 +58,7 @@ The **Google Analytics dataset**, especially the product-level data, poses signi
 | `device.deviceCategory`                | Device type which the user accessed the site.                                                        |
 | `trafficSource.medium`                 | The medium of the traffic source. Could be "organic", "cpc", "cpm", "referral", "affiliate".                                     |
 | `trafficSource.source`                 | The source of the traffic source. Could be the name of the search engine, the referring hostname, or a value of the utm_source URL parameter.                                       |
+| `trafficSource.campaign`                 | Campaign value associated with the session.                                 |
 | `geoNetwork.continent`                 | Continent from which the user accessed the site.                                                      |
 | `geoNetwork.subContinent`              | Subcontinent from which the user accessed the site.                                                   |
 | `geoNetwork.country`                   | Country from which the user accessed the site.                                                        |
