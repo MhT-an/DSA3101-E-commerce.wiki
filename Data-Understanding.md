@@ -2,7 +2,7 @@
 
 In this project, two primary data sources were used: Kaggle and Google BigQuery. These sources provide rich datasets that are useful for various data science tasks, such as exploratory data analysis, machine learning, and visualization.
 
-### **1. Kaggle Data Source (Online Retail Dataset)**
+### **1. Kaggle Data Source (Online Retail (UCI) Dataset)**
 Kaggle is an online platform that hosts a wide variety of datasets across numerous domains like healthcare, economics, sports, and more. It provides datasets either through public uploads or by hosting competitions where data scientists can solve problems and submit solutions. Kaggle datasets are often used in machine learning competitions, research, and tutorials.
 
 **Collection Method:**
@@ -44,6 +44,17 @@ The **Google Analytics dataset**, especially the product-level data, poses signi
 ## Data Dictionary
 
 ### Online Retail Dataset
+
+| Column                                 | Description                                                                                           |
+|----------------------------------------|-------------------------------------------------------------------------------------------------------|
+| `InvoiceNo`                        | 6-digit integer number uniquely assigned to each transaction. If this code starts with letter 'c', it indicates a cancellation .                                               |
+| `StockCode`                              | 5-digit integer number uniquely assigned to each distinct product.                                                   |
+| `Description`                          | Name of the product.                          |
+| `Quantity`                        | Quantity of product per transaction.                                                |
+| `InvoiceDate`                              | Day and time of transaction.                                                   |
+| `UnitPrice`                          | Product per unit price.                          |
+| `CustomerID`                        | 5-digit integer number uniquely assigned to each customer.                                                |
+| `Country`                              | Country where customer resides.                                                  |
 
 
 ### Google Analytics Dataset
